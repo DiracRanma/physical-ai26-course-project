@@ -84,7 +84,10 @@ def main():
                 print(f"[staged] step={self.t} {before} -> {(route.object_name,route.phase)}: {route.reason}",flush=True)
             if route.reset_expert and route.object_name is not None:
                 self.policies[route.object_name].reset()
-            raw=self.policies[route.object_name].get_action(obs)[0].cpu() if route.action_allowed else hold
+            raw=self.policies[route.object_name].get_action(obs)[0].cpu().clone() if route.action_allowed else hold
+            if route.phase==Phase.VERIFY:
+                # Let the *same* expert retreat, but never reclose during handoff.
+                raw[-1]=1.
             if self.shaper:
                 raw=torch.from_numpy(self.shaper.apply(raw.numpy(),state[:7].numpy()))
             return raw.unsqueeze(0)

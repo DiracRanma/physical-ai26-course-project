@@ -39,13 +39,13 @@ class Route:
 
 class StageRouter:
     def __init__(self, *, pose_frames=3, hold_frames=3, box_frames=5,
-                 loss_frames=6, grasp_limit=630, verify_limit=100, min_confidence=.7):
+                 loss_frames=6, grasp_limit=630, verify_limit=100, settle_frames=30, min_confidence=.7):
         count_values = (pose_frames, hold_frames, box_frames, loss_frames, grasp_limit, verify_limit)
-        if min(count_values) < 1 or not 0 <= min_confidence <= 1:
+        if min(count_values) < 1 or not 0 <= settle_frames < verify_limit or not 0 <= min_confidence <= 1:
             raise ValueError("Invalid observer thresholds")
         self.pose_frames, self.hold_frames, self.box_frames, self.loss_frames = count_values[:4]
         self.grasp_limit, self.verify_limit = count_values[4:]
-        self.min_confidence = min_confidence
+        self.min_confidence, self.settle_frames = min_confidence, settle_frames
         self.reset()
 
     @property
@@ -59,12 +59,13 @@ class StageRouter:
     def _enter(self, phase):
         self.phase = phase
         self.tick = self.stable = self.loss = 0
-        self.closed_seen = False
+        self.closed_seen = self.box_confirmed = False
         self.last_pose = None
 
     def _result(self, *, reset=False, reason=""):
-        return Route(self.target, self.phase, self.phase in (Phase.GRASP, Phase.CARRY),
-                     reset, reason)
+        active = self.phase in (Phase.GRASP, Phase.CARRY)
+        retreat = self.phase == Phase.VERIFY and self.tick < self.settle_frames
+        return Route(self.target, self.phase, active or retreat, reset, reason)
 
     def _retry(self, reason):
         self._enter(Phase.LOCATE)
@@ -117,7 +118,11 @@ class StageRouter:
 
         if self.phase == Phase.VERIFY:
             self.stable = self.stable+1 if e.in_box is True and e.gripper_closed is False else 0
-            if self.stable >= self.box_frames:
+            if e.in_box is False:
+                self.box_confirmed = False
+            elif self.stable >= self.box_frames:
+                self.box_confirmed = True
+            if self.box_confirmed and self.tick >= self.settle_frames:
                 self.index += 1
                 self._enter(Phase.COMPLETE if self.target is None else Phase.LOCATE)
                 return self._result(reset=True, reason="object verified inside box")

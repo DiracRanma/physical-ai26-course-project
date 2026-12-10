@@ -6,7 +6,7 @@ from scripts.toy_blocks_stage_router import Evidence, ORDER, Phase, RoutedExpert
 class TestRoute(unittest.TestCase):
     def setUp(self):
         self.r=StageRouter(pose_frames=2,hold_frames=2,box_frames=2,loss_frames=2,
-                           grasp_limit=10,verify_limit=4)
+                           grasp_limit=10,verify_limit=4,settle_frames=1)
 
     def see(self, target=None, **kwargs):
         return self.r.update(Evidence(target or self.r.target, **kwargs))
@@ -26,6 +26,21 @@ class TestRoute(unittest.TestCase):
         for _ in range(2):
             result=self.see(gripper_closed=False,in_box=True)
         return result
+
+    def test_verified_release_waits_for_retreat_before_next_expert(self):
+        self.r=StageRouter(pose_frames=2,hold_frames=2,box_frames=2,loss_frames=2,
+                           grasp_limit=10,verify_limit=8,settle_frames=4)
+        self.lock()
+        self.lift()
+        self.see(gripper_closed=False)
+        for _ in range(2):
+            result=self.see(gripper_closed=False,in_box=True)
+        self.assertEqual((result.object_name,result.phase),(ORDER[0],Phase.VERIFY))
+        self.assertTrue(result.action_allowed)
+        self.see(gripper_closed=False,in_box=None)
+        result=self.see(gripper_closed=False,in_box=None)
+        self.assertEqual((result.object_name,result.phase),(ORDER[1],Phase.LOCATE))
+        self.assertFalse(result.action_allowed)
 
     def test_sequence(self):
         for i,target in enumerate(ORDER):
