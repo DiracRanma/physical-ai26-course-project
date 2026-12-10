@@ -70,3 +70,30 @@ joint state, reset expert action queues on reacquisition, and hold when visual
 evidence is missing. The controller logic has unit tests; its camera evidence
 adapter and full multi-expert rollout still require Isaac tests. This is not
 a result from, or drop-in replacement for, the default ACT evaluator.
+
+### Running the experimental fixed-order controller and smoothed-v2 training
+
+The integration entry point is scripts/rollout_staged_toy_blocks.py. It expects
+PHYAI_STAGE_EXPERTS to name a JSON file mapping green_block, blue_block, red_block
+to three distinct ACT checkpoint paths and their stage reports. Supply the usual
+rollout arguments, the public evaluation file, and one simulation environment.
+The normal CLI checkpoint argument is required by the parser; the three experts
+come from the manifest. It uses front RGB, wrist RGB and measured joints, without
+changing the official scoring function. The staged rollout still needs end-to-end
+validation; archived checks use real images and recorded finger state, not an
+official policy rollout.
+
+The RGB observer uses an image-plane pose for acquisition only. A precise
+pre-close wrist alignment gate requires calibrated world-frame position and
+jaw-axis estimates. Do not pass the image-plane proxy into the geometry
+validator. The optional PHYAI_STAGE_MAX_STEP_RAD seven-joint array applies the
+per-step joint target limiter; binary gripper commands are not averaged.
+
+For the new training, substitute train_smooth_toy_blocks_stage_act.py for the
+original stage trainer. The three stage datasets keep the same observations and
+do not modify the source LeRobot dataset. Within each stage arm target deltas are
+limited, starting at measured joint pose. The trainer asserts that every binary
+gripper action and the joint targets around grasp closure are unchanged. The
+anchors from 100 frames before closure through the first 12 closure frames are
+sampled twice as often; future actions never cross an object segment boundary.
+Use each object's own output directory and 2,000 steps; save every 1,000 steps.
