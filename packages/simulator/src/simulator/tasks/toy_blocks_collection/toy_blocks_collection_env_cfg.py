@@ -64,7 +64,7 @@ class ToyBlocksCollectionSceneCfg(SingleArmFrankaTaskSceneCfg):
             mass_props=MassPropertiesCfg(mass=0.1),
         ),
         init_state=RigidObjectCfg.InitialStateCfg(
-            pos=(3.25, 0.95, 0.45),
+            pos=(3.45, 0.82, 0.45),
             rot=(0.707, 0.0, 0.0, 0.707),
         ),
     )
@@ -76,7 +76,7 @@ class ToyBlocksCollectionSceneCfg(SingleArmFrankaTaskSceneCfg):
             mass_props=MassPropertiesCfg(mass=0.1),
         ),
         init_state=RigidObjectCfg.InitialStateCfg(
-            pos=(3.4, 0.8, 0.45),
+            pos=(3.33, 0.82, 0.45),
             rot=(0.707, 0.0, 0.0, 0.707),
         ),
     )
@@ -88,7 +88,7 @@ class ToyBlocksCollectionSceneCfg(SingleArmFrankaTaskSceneCfg):
             mass_props=MassPropertiesCfg(mass=0.1),
         ),
         init_state=RigidObjectCfg.InitialStateCfg(
-            pos=(3.5, 0.9, 0.45),
+            pos=(3.39, 0.72, 0.45),
             rot=(0.26788, -0.2733, 0.65215, 0.65441),
         ),
     )
@@ -217,18 +217,18 @@ class ToyBlocksCollectionEnvCfg(SingleArmFrankaTaskEnvCfg):
                 randomize_objects_apart(
                     pose_ranges={
                         "green_block": {
-                            "x": (-0.05, 0.05),
-                            "y": (-0.05, 0.05),
+                            "x": (-0.03, 0.03),
+                            "y": (-0.03, 0.03),
                             "z": (0.0, 0.0),
                         },
                         "blue_block": {
-                            "x": (-0.05, 0.05),
-                            "y": (-0.05, 0.05),
+                            "x": (-0.03, 0.03),
+                            "y": (-0.03, 0.03),
                             "z": (0.0, 0.0),
                         },
                         "red_block": {
-                            "x": (-0.05, 0.05),
-                            "y": (-0.05, 0.05),
+                            "x": (-0.03, 0.03),
+                            "y": (-0.03, 0.03),
                             "z": (0.0, 0.0),
                         },
                     },

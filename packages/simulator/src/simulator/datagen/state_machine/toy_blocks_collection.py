@@ -70,7 +70,7 @@ _GRASP_RETREAT_PER_OBJECT: dict[str, float] = {
 # fingers close (helps short / hollow shapes like Bridge); equal to it keeps
 # the EE still while fingers close (helps wide cylinders like the Cylinder USD).
 _GRASP_Z_AT_CLOSE_PER_OBJECT: dict[str, float] = {
-    "green_block": 0.0,
+    "green_block": 0.015,
     "blue_block": _GRASP_Z_OFFSET,
     "red_block": 0.0,
 }
@@ -280,6 +280,10 @@ class ToyBlocksCollectionStateMachine(StateMachineBase):
     def pre_step(self, env) -> None:
         pass
 
+    def object_pose(self, env, name):
+        asset = env.scene[name].data
+        return asset.root_pos_w.clone(), asset.root_quat_w.clone()
+
     def get_action(self, env) -> torch.Tensor:
         robot = env.scene["robot"]
         robot.write_joint_damping_to_sim(damping=10.0)
@@ -288,8 +292,7 @@ class ToyBlocksCollectionStateMachine(StateMachineBase):
         num_envs = env.num_envs
 
         obj_name = _OBJECT_NAMES[self._current_object_idx]
-        obj_pos_w = env.scene[obj_name].data.root_pos_w.clone()
-        obj_quat_w = env.scene[obj_name].data.root_quat_w.clone()
+        obj_pos_w, obj_quat_w = self.object_pose(env, obj_name)
         box_pos_w = env.scene[_STORAGE_BOX_NAME].data.root_pos_w.clone()
         robot_root_pos_w = robot.data.root_pos_w.clone()
 
