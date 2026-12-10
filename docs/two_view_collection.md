@@ -54,3 +54,19 @@ with 32,575 source frames. Original action sequences, video timestamps,
 normalization statistics, and future-action episode boundary padding are kept.
 The original dataset stays unchanged, and the resulting checkpoint uses the
 ordinary ACT input/output interface.
+
+## Experimental fixed-order expert controller (not the default submitted checkpoint)
+
+Use the saved stage index from build_staged_demo_index.py. Run train_toy_blocks_stage_act.py
+once for each of green_block, blue_block, and red_block with the same ACT options
+as above, separate job/output directories, and TOY_BLOCK_STAGE,
+TOY_BLOCK_STAGE_INDEX and TOY_BLOCK_STAGE_REPORT set. The index anchors are
+sliced per object, and all future action queries pad at that object's segment
+boundary instead of borrowing another object's actions.
+
+The StageRouter keeps one target in green/blue/red order. The integration must
+supply validated pose, hold and box observations from front/wrist RGB and measured
+joint state, reset expert action queues on reacquisition, and hold when visual
+evidence is missing. The controller logic has unit tests; its camera evidence
+adapter and full multi-expert rollout still require Isaac tests. This is not
+a result from, or drop-in replacement for, the default ACT evaluator.
