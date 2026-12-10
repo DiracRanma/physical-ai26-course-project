@@ -38,3 +38,19 @@ lerobot-train \
 ```
 
 The training run uses LeRobot 0.4.4 with PyAV and CUDA, with Isaac Sim closed. Datasets, images, logs, credentials and checkpoint weights are not committed.
+
+## Start-aligned full-task ACT experiment
+
+Use the same 13 complete episodes, camera inputs, actions, and training arguments
+as above. Replace the lerobot-train entry point with
+python scripts/datagen/train_start_aligned_act.py and use a new job name and output
+directory. Set ALIGN_MANIFEST to a new writable JSON path. This run starts from
+new ACT weights; it does not resume the previous policy.
+
+The wrapper keeps all three object cycles and skips the first 53 stationary
+sampling anchors in each of the seven newer episodes. It verifies this from the
+recorded arm targets before starting. There are 32,204 legal anchors, compared
+with 32,575 source frames. Original action sequences, video timestamps,
+normalization statistics, and future-action episode boundary padding are kept.
+The original dataset stays unchanged, and the resulting checkpoint uses the
+ordinary ACT input/output interface.
