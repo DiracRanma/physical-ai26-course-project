@@ -39,7 +39,7 @@ class Route:
 
 class StageRouter:
     def __init__(self, *, pose_frames=3, hold_frames=3, box_frames=5,
-                 loss_frames=6, grasp_limit=225, verify_limit=100, min_confidence=.7):
+                 loss_frames=6, grasp_limit=630, verify_limit=100, min_confidence=.7):
         count_values = (pose_frames, hold_frames, box_frames, loss_frames, grasp_limit, verify_limit)
         if min(count_values) < 1 or not 0 <= min_confidence <= 1:
             raise ValueError("Invalid observer thresholds")
