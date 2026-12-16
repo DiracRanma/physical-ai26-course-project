@@ -69,10 +69,19 @@ def _write_figures(args: argparse.Namespace, store, result, **kinds) -> None:
             print(f"  {path}")
 
 
+def _json_safe(obj):
+    """Turn tuple dict keys such as (1, 1) into strings such as "1,1", recursively."""
+    if isinstance(obj, dict):
+        return {(",".join(map(str, k)) if isinstance(k, tuple) else k): _json_safe(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_json_safe(v) for v in obj]
+    return obj
+
+
 def _write_json(args: argparse.Namespace, result) -> None:
     if args.json:
         args.json.parent.mkdir(parents=True, exist_ok=True)
-        args.json.write_text(json.dumps(result.to_dict(), indent=2) + "\n")
+        args.json.write_text(json.dumps(_json_safe(result.to_dict()), indent=2, default=float) + "\n")
 
 
 def _print_reports(args: argparse.Namespace, reports: list[tuple[str, object]]) -> None:
