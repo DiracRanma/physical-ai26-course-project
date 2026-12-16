@@ -1,0 +1,11 @@
+# Lighting spec v1 (Ella): ranges = public eval file, 3x3 bins, >= 3 episodes per cell
+@prefix cp:   <http://taica.course/cp/ontology#> .
+@prefix spec: <http://taica.course/cp/spec/mine#> .
+spec:image_augmentation_axis a cp:ImageAugmentationAxis ;
+    cp:hasRequirement spec:rect_light_req .
+spec:rect_light_req a cp:LightingRequirement ;
+    cp:lightName "rect_light" ;
+    cp:intensityMin 2500.0 ; cp:intensityMax 8000.0 ;
+    cp:colorTemperatureMin 3000.0 ; cp:colorTemperatureMax 6500.0 ;
+    cp:numBinsIntensity 3 ; cp:numBinsColorTemperature 3 ;
+    cp:minEpisodesPerCell 3 .

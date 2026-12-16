@@ -1,0 +1,23 @@
+# Object Poses spec v1 (Ella): area = public eval range (nominal +-3 cm), 3x3 grid (2 cm cells), >= 3 episodes per cell
+@prefix cp:   <http://taica.course/cp/ontology#> .
+@prefix spec: <http://taica.course/cp/spec/mine#> .
+spec:object_pose_axis a cp:ObjectPoseAxis ;
+    cp:hasRequirement spec:green_req, spec:blue_req, spec:red_req .
+spec:green_req a cp:ObjectPositionRequirement ;
+    cp:hasTaskObject spec:green_block ; cp:hasAreaConfiguration spec:green_area ; cp:minEpisodesPerCell 3 .
+spec:green_block a cp:TaskObject ; cp:name "green_block" .
+spec:green_area a cp:AreaConfiguration ; cp:hasCoverageGrid spec:green_grid ;
+    cp:areaXMin 3.42 ; cp:areaXMax 3.48 ; cp:areaYMin 0.79 ; cp:areaYMax 0.85 .
+spec:green_grid a cp:CoverageGrid ; cp:numCellW 3 ; cp:numCellH 3 .
+spec:blue_req a cp:ObjectPositionRequirement ;
+    cp:hasTaskObject spec:blue_block ; cp:hasAreaConfiguration spec:blue_area ; cp:minEpisodesPerCell 3 .
+spec:blue_block a cp:TaskObject ; cp:name "blue_block" .
+spec:blue_area a cp:AreaConfiguration ; cp:hasCoverageGrid spec:blue_grid ;
+    cp:areaXMin 3.30 ; cp:areaXMax 3.36 ; cp:areaYMin 0.79 ; cp:areaYMax 0.85 .
+spec:blue_grid a cp:CoverageGrid ; cp:numCellW 3 ; cp:numCellH 3 .
+spec:red_req a cp:ObjectPositionRequirement ;
+    cp:hasTaskObject spec:red_block ; cp:hasAreaConfiguration spec:red_area ; cp:minEpisodesPerCell 3 .
+spec:red_block a cp:TaskObject ; cp:name "red_block" .
+spec:red_area a cp:AreaConfiguration ; cp:hasCoverageGrid spec:red_grid ;
+    cp:areaXMin 3.36 ; cp:areaXMax 3.42 ; cp:areaYMin 0.69 ; cp:areaYMax 0.75 .
+spec:red_grid a cp:CoverageGrid ; cp:numCellW 3 ; cp:numCellH 3 .
