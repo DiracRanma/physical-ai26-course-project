@@ -1,0 +1,928 @@
+{
+  "passed": true,
+  "checks": [],
+  "comparisons": [
+    {
+      "store": "stores/toy-blocks-merged-62-20261212",
+      "spec": "object_pose",
+      "rollout": "E1d-A50k-TE-48",
+      "eval_file": "eval/toy_blocks_collection_eval.py",
+      "seed": 42,
+      "runs": 48,
+      "successes": 14,
+      "aborted": 0,
+      "errors": [],
+      "warnings": [],
+      "axes": [
+        {
+          "axis": "object_pose",
+          "run_covered": {
+            "10": true,
+            "31": true,
+            "16": true,
+            "22": true,
+            "34": true,
+            "44": true,
+            "33": true,
+            "6": true,
+            "35": true,
+            "30": true,
+            "7": true,
+            "29": true,
+            "21": true,
+            "15": true,
+            "37": true,
+            "4": true,
+            "43": true,
+            "9": true,
+            "0": true,
+            "40": true,
+            "26": true,
+            "1": true,
+            "47": true,
+            "28": true,
+            "36": true,
+            "23": true,
+            "3": true,
+            "18": true,
+            "14": true,
+            "41": true,
+            "13": true,
+            "27": true,
+            "12": true,
+            "46": true,
+            "24": true,
+            "32": true,
+            "25": true,
+            "8": true,
+            "19": true,
+            "11": true,
+            "42": true,
+            "38": true,
+            "17": true,
+            "2": true,
+            "5": true,
+            "20": true,
+            "45": true,
+            "39": true
+          },
+          "errors": [],
+          "findings": [],
+          "objects": [
+            {
+              "object_name": "blue_block",
+              "cell_size": [
+                0.02,
+                0.02
+              ],
+              "requirement_area": [
+                3.3,
+                3.36,
+                0.79,
+                0.85
+              ],
+              "min_episodes": 3,
+              "cells": [
+                [
+                  {
+                    "i": 0,
+                    "j": 0,
+                    "x_range": [
+                      3.3,
+                      3.32
+                    ],
+                    "y_range": [
+                      0.79,
+                      0.81
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 5,
+                    "successes": 2
+                  },
+                  {
+                    "i": 1,
+                    "j": 0,
+                    "x_range": [
+                      3.32,
+                      3.34
+                    ],
+                    "y_range": [
+                      0.79,
+                      0.81
+                    ],
+                    "inside": true,
+                    "episodes": 4,
+                    "min_episodes": 3,
+                    "runs": 6,
+                    "successes": 2
+                  },
+                  {
+                    "i": 2,
+                    "j": 0,
+                    "x_range": [
+                      3.34,
+                      3.36
+                    ],
+                    "y_range": [
+                      0.79,
+                      0.81
+                    ],
+                    "inside": true,
+                    "episodes": 4,
+                    "min_episodes": 3,
+                    "runs": 4,
+                    "successes": 2
+                  }
+                ],
+                [
+                  {
+                    "i": 0,
+                    "j": 1,
+                    "x_range": [
+                      3.3,
+                      3.32
+                    ],
+                    "y_range": [
+                      0.81,
+                      0.83
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 5,
+                    "successes": 0
+                  },
+                  {
+                    "i": 1,
+                    "j": 1,
+                    "x_range": [
+                      3.32,
+                      3.34
+                    ],
+                    "y_range": [
+                      0.81,
+                      0.83
+                    ],
+                    "inside": true,
+                    "episodes": 13,
+                    "min_episodes": 3,
+                    "runs": 8,
+                    "successes": 2
+                  },
+                  {
+                    "i": 2,
+                    "j": 1,
+                    "x_range": [
+                      3.34,
+                      3.36
+                    ],
+                    "y_range": [
+                      0.81,
+                      0.83
+                    ],
+                    "inside": true,
+                    "episodes": 4,
+                    "min_episodes": 3,
+                    "runs": 4,
+                    "successes": 2
+                  }
+                ],
+                [
+                  {
+                    "i": 0,
+                    "j": 2,
+                    "x_range": [
+                      3.3,
+                      3.32
+                    ],
+                    "y_range": [
+                      0.83,
+                      0.85
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 2,
+                    "successes": 1
+                  },
+                  {
+                    "i": 1,
+                    "j": 2,
+                    "x_range": [
+                      3.32,
+                      3.34
+                    ],
+                    "y_range": [
+                      0.83,
+                      0.85
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 6,
+                    "successes": 1
+                  },
+                  {
+                    "i": 2,
+                    "j": 2,
+                    "x_range": [
+                      3.34,
+                      3.36
+                    ],
+                    "y_range": [
+                      0.83,
+                      0.85
+                    ],
+                    "inside": true,
+                    "episodes": 4,
+                    "min_episodes": 3,
+                    "runs": 8,
+                    "successes": 2
+                  }
+                ]
+              ],
+              "outside": [],
+              "runs": 48,
+              "runs_covered": 48,
+              "successes_covered": 14,
+              "successes_not_covered": 0
+            },
+            {
+              "object_name": "green_block",
+              "cell_size": [
+                0.02,
+                0.02
+              ],
+              "requirement_area": [
+                3.42,
+                3.48,
+                0.79,
+                0.85
+              ],
+              "min_episodes": 3,
+              "cells": [
+                [
+                  {
+                    "i": 0,
+                    "j": 0,
+                    "x_range": [
+                      3.42,
+                      3.44
+                    ],
+                    "y_range": [
+                      0.79,
+                      0.81
+                    ],
+                    "inside": true,
+                    "episodes": 6,
+                    "min_episodes": 3,
+                    "runs": 4,
+                    "successes": 2
+                  },
+                  {
+                    "i": 1,
+                    "j": 0,
+                    "x_range": [
+                      3.44,
+                      3.46
+                    ],
+                    "y_range": [
+                      0.79,
+                      0.81
+                    ],
+                    "inside": true,
+                    "episodes": 6,
+                    "min_episodes": 3,
+                    "runs": 7,
+                    "successes": 4
+                  },
+                  {
+                    "i": 2,
+                    "j": 0,
+                    "x_range": [
+                      3.46,
+                      3.48
+                    ],
+                    "y_range": [
+                      0.79,
+                      0.81
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 2,
+                    "successes": 2
+                  }
+                ],
+                [
+                  {
+                    "i": 0,
+                    "j": 1,
+                    "x_range": [
+                      3.42,
+                      3.44
+                    ],
+                    "y_range": [
+                      0.81,
+                      0.83
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 3,
+                    "successes": 1
+                  },
+                  {
+                    "i": 1,
+                    "j": 1,
+                    "x_range": [
+                      3.44,
+                      3.46
+                    ],
+                    "y_range": [
+                      0.81,
+                      0.83
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 11,
+                    "successes": 1
+                  },
+                  {
+                    "i": 2,
+                    "j": 1,
+                    "x_range": [
+                      3.46,
+                      3.48
+                    ],
+                    "y_range": [
+                      0.81,
+                      0.83
+                    ],
+                    "inside": true,
+                    "episodes": 7,
+                    "min_episodes": 3,
+                    "runs": 5,
+                    "successes": 1
+                  }
+                ],
+                [
+                  {
+                    "i": 0,
+                    "j": 2,
+                    "x_range": [
+                      3.42,
+                      3.44
+                    ],
+                    "y_range": [
+                      0.83,
+                      0.85
+                    ],
+                    "inside": true,
+                    "episodes": 4,
+                    "min_episodes": 3,
+                    "runs": 4,
+                    "successes": 1
+                  },
+                  {
+                    "i": 1,
+                    "j": 2,
+                    "x_range": [
+                      3.44,
+                      3.46
+                    ],
+                    "y_range": [
+                      0.83,
+                      0.85
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 2,
+                    "successes": 0
+                  },
+                  {
+                    "i": 2,
+                    "j": 2,
+                    "x_range": [
+                      3.46,
+                      3.48
+                    ],
+                    "y_range": [
+                      0.83,
+                      0.85
+                    ],
+                    "inside": true,
+                    "episodes": 6,
+                    "min_episodes": 3,
+                    "runs": 10,
+                    "successes": 2
+                  }
+                ]
+              ],
+              "outside": [],
+              "runs": 48,
+              "runs_covered": 48,
+              "successes_covered": 14,
+              "successes_not_covered": 0
+            },
+            {
+              "object_name": "red_block",
+              "cell_size": [
+                0.02,
+                0.02
+              ],
+              "requirement_area": [
+                3.36,
+                3.42,
+                0.69,
+                0.75
+              ],
+              "min_episodes": 3,
+              "cells": [
+                [
+                  {
+                    "i": 0,
+                    "j": 0,
+                    "x_range": [
+                      3.36,
+                      3.38
+                    ],
+                    "y_range": [
+                      0.69,
+                      0.71
+                    ],
+                    "inside": true,
+                    "episodes": 7,
+                    "min_episodes": 3,
+                    "runs": 6,
+                    "successes": 2
+                  },
+                  {
+                    "i": 1,
+                    "j": 0,
+                    "x_range": [
+                      3.38,
+                      3.4
+                    ],
+                    "y_range": [
+                      0.69,
+                      0.71
+                    ],
+                    "inside": true,
+                    "episodes": 4,
+                    "min_episodes": 3,
+                    "runs": 3,
+                    "successes": 1
+                  },
+                  {
+                    "i": 2,
+                    "j": 0,
+                    "x_range": [
+                      3.4,
+                      3.42
+                    ],
+                    "y_range": [
+                      0.69,
+                      0.71
+                    ],
+                    "inside": true,
+                    "episodes": 6,
+                    "min_episodes": 3,
+                    "runs": 11,
+                    "successes": 5
+                  }
+                ],
+                [
+                  {
+                    "i": 0,
+                    "j": 1,
+                    "x_range": [
+                      3.36,
+                      3.38
+                    ],
+                    "y_range": [
+                      0.71,
+                      0.73
+                    ],
+                    "inside": true,
+                    "episodes": 5,
+                    "min_episodes": 3,
+                    "runs": 5,
+                    "successes": 1
+                  },
+                  {
+                    "i": 1,
+                    "j": 1,
+                    "x_range": [
+                      3.38,
+                      3.4
+                    ],
+                    "y_range": [
+                      0.71,
+                      0.73
+                    ],
+                    "inside": true,
+                    "episodes": 11,
+                    "min_episodes": 3,
+                    "runs": 7,
+                    "successes": 1
+                  },
+                  {
+                    "i": 2,
+                    "j": 1,
+                    "x_range": [
+                      3.4,
+                      3.42
+                    ],
+                    "y_range": [
+                      0.71,
+                      0.73
+                    ],
+                    "inside": true,
+                    "episodes": 6,
+                    "min_episodes": 3,
+                    "runs": 2,
+                    "successes": 1
+                  }
+                ],
+                [
+                  {
+                    "i": 0,
+                    "j": 2,
+                    "x_range": [
+                      3.36,
+                      3.38
+                    ],
+                    "y_range": [
+                      0.73,
+                      0.75
+                    ],
+                    "inside": true,
+                    "episodes": 7,
+                    "min_episodes": 3,
+                    "runs": 3,
+                    "successes": 0
+                  },
+                  {
+                    "i": 1,
+                    "j": 2,
+                    "x_range": [
+                      3.38,
+                      3.4
+                    ],
+                    "y_range": [
+                      0.73,
+                      0.75
+                    ],
+                    "inside": true,
+                    "episodes": 6,
+                    "min_episodes": 3,
+                    "runs": 7,
+                    "successes": 3
+                  },
+                  {
+                    "i": 2,
+                    "j": 2,
+                    "x_range": [
+                      3.4,
+                      3.42
+                    ],
+                    "y_range": [
+                      0.73,
+                      0.75
+                    ],
+                    "inside": true,
+                    "episodes": 10,
+                    "min_episodes": 3,
+                    "runs": 4,
+                    "successes": 0
+                  }
+                ]
+              ],
+              "outside": [],
+              "runs": 48,
+              "runs_covered": 48,
+              "successes_covered": 14,
+              "successes_not_covered": 0
+            }
+          ],
+          "to_fill": [],
+          "widen": []
+        }
+      ],
+      "runs_in_distribution": 48,
+      "successes_in_distribution": 14,
+      "inside_runs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "passed": true,
+      "fully_covered": true,
+      "hints": []
+    },
+    {
+      "store": "stores/toy-blocks-merged-62-20261212",
+      "spec": "image_augmentation",
+      "rollout": "E1d-A50k-TE-48",
+      "eval_file": "eval/toy_blocks_collection_eval.py",
+      "seed": 42,
+      "runs": 48,
+      "successes": 14,
+      "aborted": 0,
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "message": "'rect_light': 42 run(s) started with lighting the dataset does not cover (29 failed)",
+          "focus_nodes": [
+            "rect_light/cell/(1, 1)",
+            "rect_light/cell/(0, 1)",
+            "rect_light/cell/(2, 1)",
+            "rect_light/cell/(2, 2)",
+            "rect_light/cell/(2, 0)",
+            "rect_light/cell/(0, 2)",
+            "rect_light/cell/(0, 0)",
+            "rect_light/cell/(1, 0)"
+          ],
+          "verifier": "image_augmentation"
+        }
+      ],
+      "axes": [
+        {
+          "axis": "image_augmentation",
+          "run_covered": {
+            "10": false,
+            "31": false,
+            "16": true,
+            "22": false,
+            "34": false,
+            "44": false,
+            "33": false,
+            "6": false,
+            "35": false,
+            "30": false,
+            "7": false,
+            "29": false,
+            "21": false,
+            "15": false,
+            "37": false,
+            "4": false,
+            "43": false,
+            "9": false,
+            "0": false,
+            "40": false,
+            "26": false,
+            "1": false,
+            "47": true,
+            "28": false,
+            "36": true,
+            "23": false,
+            "3": false,
+            "18": false,
+            "14": false,
+            "41": false,
+            "13": false,
+            "27": true,
+            "12": false,
+            "46": false,
+            "24": false,
+            "32": false,
+            "25": false,
+            "8": true,
+            "19": false,
+            "11": false,
+            "42": false,
+            "38": false,
+            "17": false,
+            "2": true,
+            "5": false,
+            "20": false,
+            "45": false,
+            "39": false
+          },
+          "errors": [],
+          "findings": [
+            {
+              "severity": "Warning",
+              "message": "'rect_light': 42 run(s) started with lighting the dataset does not cover (29 failed)",
+              "focus_nodes": [
+                "rect_light/cell/(1, 1)",
+                "rect_light/cell/(0, 1)",
+                "rect_light/cell/(2, 1)",
+                "rect_light/cell/(2, 2)",
+                "rect_light/cell/(2, 0)",
+                "rect_light/cell/(0, 2)",
+                "rect_light/cell/(0, 0)",
+                "rect_light/cell/(1, 0)"
+              ],
+              "verifier": "image_augmentation"
+            }
+          ],
+          "lights": [
+            {
+              "light": "rect_light",
+              "req": {
+                "iri": "http://taica.course/cp/data/toy-blocks-merged-62-20261212/spec/image_augmentation/rect_light_req",
+                "light": "rect_light",
+                "i0": 2500.0,
+                "i1": 8000.0,
+                "t0": 3000.0,
+                "t1": 6500.0,
+                "ni": 3,
+                "nt": 3,
+                "min_episodes": 3
+              },
+              "cells": {
+                "1,1": {
+                  "i": 1,
+                  "j": 1,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 2,
+                  "successes": 1
+                },
+                "0,1": {
+                  "i": 0,
+                  "j": 1,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 5,
+                  "successes": 2
+                },
+                "1,2": {
+                  "i": 1,
+                  "j": 2,
+                  "inside": true,
+                  "episodes": 62,
+                  "covered": true,
+                  "runs": 6,
+                  "successes": 1
+                },
+                "2,1": {
+                  "i": 2,
+                  "j": 1,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 6,
+                  "successes": 3
+                },
+                "2,2": {
+                  "i": 2,
+                  "j": 2,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 4,
+                  "successes": 1
+                },
+                "2,0": {
+                  "i": 2,
+                  "j": 0,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 11,
+                  "successes": 4
+                },
+                "0,2": {
+                  "i": 0,
+                  "j": 2,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 7,
+                  "successes": 0
+                },
+                "0,0": {
+                  "i": 0,
+                  "j": 0,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 5,
+                  "successes": 1
+                },
+                "1,0": {
+                  "i": 1,
+                  "j": 0,
+                  "inside": true,
+                  "episodes": 0,
+                  "covered": false,
+                  "runs": 2,
+                  "successes": 1
+                }
+              },
+              "counts": {
+                "7,62": 1
+              }
+            }
+          ]
+        }
+      ],
+      "runs_in_distribution": 6,
+      "successes_in_distribution": 1,
+      "inside_runs": [
+        2,
+        8,
+        16,
+        27,
+        36,
+        47
+      ],
+      "passed": true,
+      "fully_covered": false,
+      "hints": [
+        "Lighting: where to record more episodes:",
+        "  rect_light: record more episodes with intensity 6166.67..8000 and 3000..4166.67 K (has 0, needs 3; 11 run(s), 7 failed)",
+        "  rect_light: record more episodes with intensity 2500..4333.33 and 5333.33..6500 K (has 0, needs 3; 7 run(s), 7 failed)",
+        "  rect_light: record more episodes with intensity 2500..4333.33 and 3000..4166.67 K (has 0, needs 3; 5 run(s), 4 failed)",
+        "  rect_light: record more episodes with intensity 2500..4333.33 and 4166.67..5333.33 K (has 0, needs 3; 5 run(s), 3 failed)",
+        "  rect_light: record more episodes with intensity 6166.67..8000 and 4166.67..5333.33 K (has 0, needs 3; 6 run(s), 3 failed)",
+        "  rect_light: record more episodes with intensity 6166.67..8000 and 5333.33..6500 K (has 0, needs 3; 4 run(s), 3 failed)",
+        "  rect_light: record more episodes with intensity 4333.33..6166.67 and 3000..4166.67 K (has 0, needs 3; 2 run(s), 1 failed)",
+        "  rect_light: record more episodes with intensity 4333.33..6166.67 and 4166.67..5333.33 K (has 0, needs 3; 2 run(s), 1 failed)",
+        ""
+      ]
+    }
+  ],
+  "combined": [
+    {
+      "rollout": "E1d-A50k-TE-48",
+      "specs": [
+        "object_pose",
+        "image_augmentation"
+      ],
+      "axes": [
+        "object_pose",
+        "image_augmentation"
+      ],
+      "skipped": [],
+      "runs": 48,
+      "successes": 14,
+      "runs_in_distribution": 6,
+      "successes_in_distribution": 1,
+      "inside_runs": [
+        2,
+        8,
+        16,
+        27,
+        36,
+        47
+      ],
+      "fully_covered": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+run,raw_k,raw_n,raw_rate,std_pooled 4 runs,std_pooled 4 runs_lo,std_pooled 4 runs_hi,std_E1b+E1d,std_E1b+E1d_lo,std_E1b+E1d_hi,std_equal thirds,std_equal thirds_lo,std_equal thirds_hi
+E1,1,48,0.021,0.019,0.0,0.057,0.016,0.0,0.048,0.02,0.0,0.059
+E1b,9,48,0.188,0.196,0.097,0.295,0.183,0.083,0.283,0.199,0.097,0.302
+E1c,10,48,0.208,0.17,0.102,0.238,0.143,0.086,0.2,0.175,0.105,0.246
+E1d,14,48,0.292,0.315,0.198,0.438,0.291,0.183,0.413,0.32,0.2,0.443

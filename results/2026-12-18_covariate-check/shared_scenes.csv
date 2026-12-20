@@ -1,0 +1,5 @@
+pair,shared,both,only_first,only_second,neither,mcnemar_p
+E1 vs E1b,8,0,1,2,5,1.0
+E1b vs E1d,25,2,1,10,12,0.01171875
+E1b vs E1c,21,2,2,3,14,1.0
+E1 vs E1d,16,1,0,2,13,0.5

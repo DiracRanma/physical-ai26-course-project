@@ -1,0 +1,68 @@
+Store   : stores/toy-blocks-merged-62-20261212
+Spec    : object_pose
+Rollout : E1-A10k-48  (eval/toy_blocks_collection_eval.py, seed 42)
+Runs    : 48 finished, 1 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 9/9 sampled cells, 48/48 runs (100%)
+  success: 1/48 covered vs 0/0 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 9/9 sampled cells, 48/48 runs (100%)
+  success: 1/48 covered vs 0/0 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 9/9 sampled cells, 48/48 runs (100%)
+  success: 1/48 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 48/48 runs (100%)
+  success 1/48 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+Store   : stores/toy-blocks-merged-62-20261212
+Spec    : image_augmentation
+Rollout : E1-A10k-48  (eval/toy_blocks_collection_eval.py, seed 42)
+Runs    : 48 finished, 1 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 3 episodes each
+  covered: 6/48 runs (12%)
+  success: 0/6 covered vs 1/42 not covered
+
+In distribution (covered on every axis: image_augmentation): 6/48 runs (12%)
+  success 0/6 in distribution vs 1/42 outside
+
+Lighting: where to record more episodes:
+  rect_light: record more episodes with intensity 6166.67..8000 and 3000..4166.67 K (has 0, needs 3; 11 run(s), 11 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 5333.33..6500 K (has 0, needs 3; 7 run(s), 7 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 4166.67..5333.33 K (has 0, needs 3; 6 run(s), 6 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 3000..4166.67 K (has 0, needs 3; 5 run(s), 5 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 4166.67..5333.33 K (has 0, needs 3; 5 run(s), 5 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 5333.33..6500 K (has 0, needs 3; 4 run(s), 4 failed)
+  rect_light: record more episodes with intensity 4333.33..6166.67 and 3000..4166.67 K (has 0, needs 3; 2 run(s), 2 failed)
+  rect_light: record more episodes with intensity 4333.33..6166.67 and 4166.67..5333.33 K (has 0, needs 3; 2 run(s), 1 failed)
+
+WARNING   'rect_light': 42 run(s) started with lighting the dataset does not cover (41 failed)  [rect_light/cell/(1, 1), rect_light/cell/(0, 1), rect_light/cell/(2, 1) (+5 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : E1-A10k-48
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 6/48 runs (12%)
+  success 0/6 in distribution vs 1/42 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/toy-blocks-merged-62-20261212/findings/
+Figures written to stores/toy-blocks-merged-62-20261212/figures/compare/ (4):
+  stores/toy-blocks-merged-62-20261212/figures/compare/object_pose__E1-A10k-48__blue_block.png
+  stores/toy-blocks-merged-62-20261212/figures/compare/object_pose__E1-A10k-48__green_block.png
+  stores/toy-blocks-merged-62-20261212/figures/compare/object_pose__E1-A10k-48__red_block.png
+  stores/toy-blocks-merged-62-20261212/figures/compare/image_augmentation__E1-A10k-48__rect_light.png

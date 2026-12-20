@@ -1,0 +1,122 @@
+== E1b-A10k-TE-48 (checkpoint checkpoints/A10k-te): 9/48 (19%)
+  [green_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:     0/6 (0%)     0/2 (0%)     0/5 (0%)
+    dy -10..+10:    1/6 (17%)     0/7 (0%)    2/9 (22%)
+    dy -30..-10:    1/3 (33%)    4/7 (57%)    1/3 (33%)
+    dx -30..-10 mm: 2/15 vs rest 7/33  Fisher p=0.6995
+    dx -10..+10 mm: 4/16 vs rest 5/32  Fisher p=0.4566
+    dx +10..+30 mm: 3/17 vs rest 6/31  Fisher p=1.0000
+    dy -30..-10 mm: 6/13 vs rest 3/35  Fisher p=0.0073  <-- p<0.05
+    dy -10..+10 mm: 3/22 vs rest 6/26  Fisher p=0.4783
+    dy +10..+30 mm: 0/13 vs rest 9/35  Fisher p=0.0896
+  [blue_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:    1/2 (50%)    2/6 (33%)     0/7 (0%)
+    dy -10..+10:    1/6 (17%)    2/8 (25%)     0/3 (0%)
+    dy -30..-10:    1/6 (17%)    1/5 (20%)    1/5 (20%)
+    dx -30..-10 mm: 3/14 vs rest 6/34  Fisher p=1.0000
+    dx -10..+10 mm: 5/19 vs rest 4/29  Fisher p=0.4511
+    dx +10..+30 mm: 1/15 vs rest 8/33  Fisher p=0.2389
+    dy -30..-10 mm: 3/16 vs rest 6/32  Fisher p=1.0000
+    dy -10..+10 mm: 3/17 vs rest 6/31  Fisher p=1.0000
+    dy +10..+30 mm: 3/15 vs rest 6/33  Fisher p=1.0000
+  [red_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:     0/2 (0%)     0/4 (0%)     0/6 (0%)
+    dy -10..+10:    1/4 (25%)    3/7 (43%)     0/2 (0%)
+    dy -30..-10:    4/8 (50%)    1/5 (20%)    0/10 (0%)
+    dx -30..-10 mm: 5/14 vs rest 4/34  Fisher p=0.0986
+    dx -10..+10 mm: 4/16 vs rest 5/32  Fisher p=0.4566
+    dx +10..+30 mm: 0/18 vs rest 9/30  Fisher p=0.0176  <-- p<0.05
+    dy -30..-10 mm: 5/23 vs rest 4/25  Fisher p=0.7195
+    dy -10..+10 mm: 4/13 vs rest 5/35  Fisher p=0.2280
+    dy +10..+30 mm: 0/12 vs rest 9/36  Fisher p=0.0882
+  [lighting]
+    intensity 2500..4333: 4/17 vs rest 5/31  Fisher p=0.7015
+    intensity 4333..6167: 1/10 vs rest 8/38  Fisher p=0.6614
+    intensity 6167..8000: 4/21 vs rest 5/27  Fisher p=1.0000
+    temperature 3000..4167: 5/18 vs rest 4/30  Fisher p=0.2654
+    temperature 4167..5333: 2/13 vs rest 7/35  Fisher p=1.0000
+    temperature 5333..6500: 2/17 vs rest 7/31  Fisher p=0.4603
+    lighting covered by training data: 0/6 (0%)  vs not covered: 9/42 (21%)
+
+== E1d-A50k-TE-48 (checkpoint checkpoints/A50k-te): 14/48 (29%)
+  [green_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:    1/4 (25%)     0/2 (0%)   2/10 (20%)
+    dy -10..+10:    1/3 (33%)    1/11 (9%)    1/5 (20%)
+    dy -30..-10:    2/4 (50%)    4/7 (57%)   2/2 (100%)
+    dx -30..-10 mm: 4/11 vs rest 10/37  Fisher p=0.7075
+    dx -10..+10 mm: 5/20 vs rest 9/28  Fisher p=0.7502
+    dx +10..+30 mm: 5/17 vs rest 9/31  Fisher p=1.0000
+    dy -30..-10 mm: 8/13 vs rest 6/35  Fisher p=0.0048  <-- p<0.05
+    dy -10..+10 mm: 3/19 vs rest 11/29  Fisher p=0.1187
+    dy +10..+30 mm: 3/16 vs rest 11/32  Fisher p=0.3279
+  [blue_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:    1/2 (50%)    1/6 (17%)    2/8 (25%)
+    dy -10..+10:     0/5 (0%)    2/8 (25%)    2/4 (50%)
+    dy -30..-10:    2/5 (40%)    2/6 (33%)    2/4 (50%)
+    dx -30..-10 mm: 3/12 vs rest 11/36  Fisher p=1.0000
+    dx -10..+10 mm: 5/20 vs rest 9/28  Fisher p=0.7502
+    dx +10..+30 mm: 6/16 vs rest 8/32  Fisher p=0.5026
+    dy -30..-10 mm: 6/15 vs rest 8/33  Fisher p=0.3153
+    dy -10..+10 mm: 4/17 vs rest 10/31  Fisher p=0.7414
+    dy +10..+30 mm: 4/16 vs rest 10/32  Fisher p=0.7460
+  [red_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:     0/3 (0%)    3/7 (43%)     0/4 (0%)
+    dy -10..+10:    1/5 (20%)    1/7 (14%)    1/2 (50%)
+    dy -30..-10:    2/6 (33%)    1/3 (33%)   5/11 (45%)
+    dx -30..-10 mm: 3/14 vs rest 11/34  Fisher p=0.5101
+    dx -10..+10 mm: 5/17 vs rest 9/31  Fisher p=1.0000
+    dx +10..+30 mm: 6/17 vs rest 8/31  Fisher p=0.5225
+    dy -30..-10 mm: 8/20 vs rest 6/28  Fisher p=0.2061
+    dy -10..+10 mm: 3/14 vs rest 11/34  Fisher p=0.5101
+    dy +10..+30 mm: 3/14 vs rest 11/34  Fisher p=0.5101
+  [lighting]
+    intensity 2500..4333: 3/17 vs rest 11/31  Fisher p=0.3201
+    intensity 4333..6167: 3/10 vs rest 11/38  Fisher p=1.0000
+    intensity 6167..8000: 8/21 vs rest 6/27  Fisher p=0.3384
+    temperature 3000..4167: 6/18 vs rest 8/30  Fisher p=0.7458
+    temperature 4167..5333: 6/13 vs rest 8/35  Fisher p=0.1571
+    temperature 5333..6500: 2/17 vs rest 12/31  Fisher p=0.0947
+    lighting covered by training data: 1/6 (17%)  vs not covered: 13/42 (31%)
+
+== POOLED: 23/96 (24%)
+  [green_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:   1/10 (10%)     0/4 (0%)   2/15 (13%)
+    dy -10..+10:    2/9 (22%)    1/18 (6%)   3/14 (21%)
+    dy -30..-10:    3/7 (43%)   8/14 (57%)    3/5 (60%)
+    dx -30..-10 mm: 6/26 vs rest 17/70  Fisher p=1.0000
+    dx -10..+10 mm: 9/36 vs rest 14/60  Fisher p=1.0000
+    dx +10..+30 mm: 8/34 vs rest 15/62  Fisher p=1.0000
+    dy -30..-10 mm: 14/26 vs rest 9/70  Fisher p=0.0001  <-- p<0.05
+    dy -10..+10 mm: 6/41 vs rest 17/55  Fisher p=0.0905
+    dy +10..+30 mm: 3/29 vs rest 20/67  Fisher p=0.0662
+  [blue_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:    2/4 (50%)   3/12 (25%)   2/15 (13%)
+    dy -10..+10:    1/11 (9%)   4/16 (25%)    2/7 (29%)
+    dy -30..-10:   3/11 (27%)   3/11 (27%)    3/9 (33%)
+    dx -30..-10 mm: 6/26 vs rest 17/70  Fisher p=1.0000
+    dx -10..+10 mm: 10/39 vs rest 13/57  Fisher p=0.8100
+    dx +10..+30 mm: 7/31 vs rest 16/65  Fisher p=1.0000
+    dy -30..-10 mm: 9/31 vs rest 14/65  Fisher p=0.4505
+    dy -10..+10 mm: 7/34 vs rest 16/62  Fisher p=0.6254
+    dy +10..+30 mm: 7/31 vs rest 16/65  Fisher p=1.0000
+  [red_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:     0/5 (0%)   3/11 (27%)    0/10 (0%)
+    dy -10..+10:    2/9 (22%)   4/14 (29%)    1/4 (25%)
+    dy -30..-10:   6/14 (43%)    2/8 (25%)   5/21 (24%)
+    dx -30..-10 mm: 8/28 vs rest 15/68  Fisher p=0.5999
+    dx -10..+10 mm: 9/33 vs rest 14/63  Fisher p=0.6200
+    dx +10..+30 mm: 6/35 vs rest 17/61  Fisher p=0.3219
+    dy -30..-10 mm: 13/43 vs rest 10/53  Fisher p=0.2333
+    dy -10..+10 mm: 7/27 vs rest 16/69  Fisher p=0.7943
+    dy +10..+30 mm: 3/26 vs rest 20/70  Fisher p=0.1084
+  [lighting]
+    intensity 2500..4333: 7/34 vs rest 16/62  Fisher p=0.6254
+    intensity 4333..6167: 4/20 vs rest 19/76  Fisher p=0.7736
+    intensity 6167..8000: 12/42 vs rest 11/54  Fisher p=0.4703
+    temperature 3000..4167: 11/36 vs rest 12/60  Fisher p=0.3235
+    temperature 4167..5333: 8/26 vs rest 15/70  Fisher p=0.4207
+    temperature 5333..6500: 4/34 vs rest 19/62  Fisher p=0.0467
+    lighting covered by training data: 1/12 (8%)  vs not covered: 22/84 (26%)
+
+Note: many cells and bins are tested, so treat single p<0.05 results with care;
+an effect is credible when it repeats in each log separately.

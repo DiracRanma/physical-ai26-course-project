@@ -1,0 +1,142 @@
+== 1. Per run: green-bridge rows, blue / red, lighting, rounds
+   green y rows: offset from y = 0.82 m; low -30..-10, mid -10..+10, high +10..+30 mm; k/n (rate, Wilson 95% CI)
+
+-- E1 (E1-A10k-48): total 1/48 (2%, 0-11)
+   green low : n=17 (35%)  success 1/17 (6%, 1-27)
+   green mid : n=13 (27%)  success 0/13 (0%, 0-23)
+   green high: n=18 (38%)  success 0/18 (0%, 0-18)
+   blue  dx   +3.1 ± 16.6 [-27, +30]  dy   +1.8 ± 17.2 [-27, +30] mm
+   red   dx   +0.4 ± 17.4 [-29, +26]  dy   -3.6 ± 15.4 [-29, +27] mm
+   green dx   -0.7 ± 15.7 [-30, +29]  dy   +0.8 ± 18.5 [-29, +29] mm
+   blue  y rows low/mid/high: 12/20/16
+   red   y rows low/mid/high: 19/17/12
+   lighting intensity 5510 [2562, 7980], temperature 4690 K [3014, 6473], in training-covered cell 6/48
+   successes per round of 4: 1 0 0 0 0 0 0 0 0 0 0 0   (rounds 1-6: 1, rounds 7-12: 0)
+
+-- E1b (E1b-A10k-TE-48): total 9/48 (19%, 10-32)
+   green low : n=13 (27%)  success 6/13 (46%, 23-71)
+   green mid : n=22 (46%)  success 3/22 (14%, 5-33)
+   green high: n=13 (27%)  success 0/13 (0%, 0-23)
+   blue  dx   +1.0 ± 16.6 [-29, +30]  dy   -0.4 ± 16.0 [-28, +27] mm
+   red   dx   +1.2 ± 16.1 [-30, +30]  dy   -5.3 ± 16.2 [-28, +24] mm
+   green dx   +0.7 ± 15.6 [-27, +26]  dy   +0.5 ± 16.1 [-30, +27] mm
+   blue  y rows low/mid/high: 16/17/15
+   red   y rows low/mid/high: 23/13/12
+   lighting intensity 5510 [2562, 7980], temperature 4690 K [3014, 6473], in training-covered cell 6/48
+   successes per round of 4: 0 1 1 2 1 0 0 0 2 0 1 1   (rounds 1-6: 5, rounds 7-12: 4)
+
+-- E1c (E1c-A10k-TE-lightID-48): total 10/48 (21%, 12-34)
+   green low : n=19 (40%)  success 10/19 (53%, 32-73)
+   green mid : n=12 (25%)  success 0/12 (0%, 0-24)
+   green high: n=17 (35%)  success 0/17 (0%, 0-18)
+   blue  dx   +1.7 ± 13.7 [-24, +29]  dy   +4.1 ± 17.1 [-28, +30] mm
+   red   dx   +2.4 ± 16.2 [-29, +26]  dy   -2.6 ± 17.5 [-29, +26] mm
+   green dx   +0.5 ± 15.2 [-29, +26]  dy   -1.1 ± 18.5 [-29, +28] mm
+   blue  y rows low/mid/high: 13/15/20
+   red   y rows low/mid/high: 20/13/15
+   lighting intensity 5047 [4511, 5496], temperature 5590 K [5302, 5895], in training-covered cell 46/48
+   successes per round of 4: 1 1 0 1 1 1 1 1 1 0 1 1   (rounds 1-6: 5, rounds 7-12: 5)
+
+-- E1d (E1d-A50k-TE-48): total 14/48 (29%, 18-43)
+   green low : n=13 (27%)  success 8/13 (62%, 36-82)
+   green mid : n=19 (40%)  success 3/19 (16%, 6-38)
+   green high: n=16 (33%)  success 3/16 (19%, 7-43)
+   blue  dx   +2.8 ± 16.2 [-29, +29]  dy   +1.3 ± 16.2 [-28, +30] mm
+   red   dx   +1.5 ± 15.6 [-29, +30]  dy   -1.8 ± 16.7 [-26, +27] mm
+   green dx   +1.0 ± 15.3 [-30, +26]  dy   +1.7 ± 17.0 [-29, +28] mm
+   blue  y rows low/mid/high: 15/17/16
+   red   y rows low/mid/high: 20/14/14
+   lighting intensity 5510 [2562, 7980], temperature 4690 K [3014, 6473], in training-covered cell 6/48
+   successes per round of 4: 3 2 1 2 0 0 2 0 0 0 1 3   (rounds 1-6: 8, rounds 7-12: 6)
+
+== 2. Direct standardisation of success rate to common green-row shares
+   shares low/mid/high: pooled 4 runs 0.32/0.34/0.33; E1b+E1d 0.27/0.43/0.30; equal thirds 0.33/0.33/0.33
+   CI: stratified bootstrap (10,000 resamples within each run x row); a row with 0/n contributes no variance
+   run                     raw            pooled 4 runs                  E1b+E1d             equal thirds
+   E1          1/48 (2%, 0-11)   1.9% ( 0.0- 5.7)         1.6% ( 0.0- 4.8)         2.0% ( 0.0- 5.9)      
+   E1b       9/48 (19%, 10-32)  19.6% ( 9.7-29.5)        18.3% ( 8.3-28.3)        19.9% ( 9.7-30.2)      
+   E1c      10/48 (21%, 12-34)  17.0% (10.2-23.8)        14.3% ( 8.6-20.0)        17.5% (10.5-24.6)      
+   E1d      14/48 (29%, 18-43)  31.5% (19.8-43.8)        29.1% (18.3-41.3)        32.0% (20.0-44.3)      
+
+== 3. Logistic regression
+
+-- E1+E1b+E1d: success ~ low + TE + A50K: n = 144, successes = 24 (events per parameter = 8.0)
+   ML (statsmodels Logit), converged=True:
+     const  b= -5.153  OR=    0.01  95% CI OR     0.00-    0.05  Wald p=0.0000
+     low    b= +2.173  OR=    8.78  95% CI OR     3.08-   25.05  Wald p=0.0000
+     te     b= +2.807  OR=   16.56  95% CI OR     1.88-  145.73  Wald p=0.0114
+     a50k   b= +0.721  OR=    2.06  95% CI OR     0.70-    6.02  Wald p=0.1883
+     LR test drop low: p=0.0000
+     LR test drop te: p=0.0011
+     LR test drop a50k: p=0.1816
+   Firth-penalised ML (small-sample / separation check), Wald CI, penalised-LR p:
+     const  b= -4.673  OR=    0.01  95% CI OR     0.00-    0.06
+     low    b= +2.082  OR=    8.02  95% CI OR     2.89-   22.28  p=0.0000
+     te     b= +2.427  OR=   11.32  95% CI OR     1.76-   72.83  p=0.0020
+     a50k   b= +0.679  OR=    1.97  95% CI OR     0.69-    5.66  p=0.1945
+   design: E1 = A10K no-TE, E1b = A10K TE, E1d = A50K TE; there is no A50K no-TE run, so the TE effect is estimated from E1 vs E1b only and the A50K effect from E1b vs E1d only.
+
+-- E1b+E1c (E1c listed separately): success ~ low + lightID: n = 96, successes = 19 (events per parameter = 9.5)
+   ML (statsmodels Logit), converged=True:
+     const  b= -2.876  OR=    0.06  95% CI OR     0.02-    0.20  Wald p=0.0000
+     low    b= +3.071  OR=   21.55  95% CI OR     5.44-   85.42  Wald p=0.0000
+     lightid b= -0.328  OR=    0.72  95% CI OR     0.21-    2.43  Wald p=0.5974
+     LR test drop low: p=0.0000
+     LR test drop lightid: p=0.5959
+   Firth-penalised ML (small-sample / separation check), Wald CI, penalised-LR p:
+     const  b= -2.701  OR=    0.07  95% CI OR     0.02-    0.21
+     low    b= +2.879  OR=   17.79  95% CI OR     4.86-   65.12  p=0.0000
+     lightid b= -0.302  OR=    0.74  95% CI OR     0.23-    2.43  p=0.6135
+
+-- E1c alone: low 10/19 vs rest 0/29  Fisher p=1.4e-05 (0 successes outside the low row: ordinary ML has no finite estimate, so only Fisher / Firth are meaningful)
+
+-- E1c alone: success ~ low: n = 48, successes = 10 (events per parameter = 10.0)
+   ML (statsmodels Logit), converged=False:
+     const  b=-27.004  OR=    0.00  95% CI OR     0.00-     inf  Wald p=0.9998
+     low    b=+27.109  OR=593540462192.78  95% CI OR     0.00-     inf  Wald p=0.9998
+     LR test drop low: p=0.0000
+   Firth-penalised ML (small-sample / separation check), Wald CI, penalised-LR p:
+     const  b= -4.078  OR=    0.02  95% CI OR     0.00-    0.29
+     low    b= +4.178  OR=   65.21  95% CI OR     3.31- 1286.64  p=0.0000
+
+== 4. Cut-point sensitivity: low = green dy <= cut (lower bound -30 mm), low vs rest, Fisher two-sided
+   E1b      cut -15: 5/11 (45%) vs 4/37 (11%) p=0.02 | cut -10: 6/13 (46%) vs 3/35 (9%) p=0.0073 | cut -5: 6/16 (38%) vs 3/32 (9%) p=0.044
+   E1d      cut -15: 7/11 (64%) vs 7/37 (19%) p=0.0079 | cut -10: 8/13 (62%) vs 6/35 (17%) p=0.0048 | cut -5: 8/18 (44%) vs 6/30 (20%) p=0.1
+   E1b+E1d  cut -15: 12/22 (55%) vs 11/74 (15%) p=0.00036 | cut -10: 14/26 (54%) vs 9/70 (13%) p=8.2e-05 | cut -5: 14/34 (41%) vs 9/62 (15%) p=0.0055
+   E1c      cut -15: 8/16 (50%) vs 2/32 (6%) p=0.001 | cut -10: 10/19 (53%) vs 0/29 (0%) p=1.4e-05 | cut -5: 10/22 (45%) vs 0/26 (0%) p=9.9e-05
+   E1       cut -15: 1/14 (7%) vs 0/34 (0%) p=0.29 | cut -10: 1/17 (6%) vs 0/31 (0%) p=0.35 | cut -5: 1/21 (5%) vs 0/27 (0%) p=0.44
+
+== 5. merged-62: green-bridge y values (offset from 0.82 m) and counts
+   62 episodes; first-frame object_position.green_block
+     dy mm   n  row (edge->lower)  row (strict) dx values (mm)
+     -30.0   7  low                low          -30 -20 -10 -0 +10 +20 +30
+     -26.8   1  low                low          +26
+     -23.5   1  low                low          +4
+     -20.0   7  low                low          -30 -20 -10 -0 +10 +20 +30
+     -14.8   1  low                low          -22
+     -10.0   9  low                on edge      -30 -20 -12 -10 -0 -0 +10 +20 +30
+      -0.0  11  mid                mid          -30 -20 -20 -10 -0 -0 +10 +20 +20 +20 +30
+     +10.0   8  mid                on edge      -30 -20 -10 -0 +10 +12 +20 +30
+     +11.4   1  high               high         +14
+     +20.0   7  high               high         -30 -20 -10 -0 +10 +20 +30
+     +20.8   1  high               high         -8
+     +25.2   1  high               high         +24
+     +30.0   7  high               high         -30 -20 -10 -0 +10 +20 +30
+   rows (edge -> lower row): low/mid/high = 26/19/17
+   rows (strict): low/mid/high = 17/11/17, on an edge 17
+
+== 6. Episodes with lighting in the training-covered cell (intensity 4333-6167, 5333-6500 K)
+   E1: 6 covered -> ep2 -28 (low), ep8 +22 (high), ep16 +14 (high), ep27 -19 (low), ep36 -7 (mid), ep47 +20 (high)
+        rows low/mid/high covered 2/1/3 vs not covered 15/12/15; low-row success covered 0/2 (0%, 0-66) vs not covered 1/15 (7%, 1-30)
+   E1b: 6 covered -> ep2 -28 (low), ep8 +16 (high), ep16 -19 (low), ep27 +7 (mid), ep36 +22 (high), ep47 +24 (high)
+        rows low/mid/high covered 2/1/3 vs not covered 11/21/10; low-row success covered 0/2 (0%, 0-66) vs not covered 6/11 (55%, 28-79)
+   E1c: 46/48 covered (lighting restricted by design); rows 18/12/16, success 10/46
+   E1d: 6 covered -> ep2 -28 (low, OK), ep8 -20 (low), ep16 -6 (mid), ep27 +6 (mid), ep36 -6 (mid), ep47 +24 (high)
+        rows low/mid/high covered 2/3/1 vs not covered 11/16/15; low-row success covered 1/2 (50%, 9-91) vs not covered 7/11 (64%, 35-85)
+
+== Extra: scenes shared between runs (identical block positions; E1c differs in lighting)
+   both / only first / only second / neither succeeded; exact McNemar (binomial on discordant pairs)
+   E1 vs E1b: 8 shared scenes (rows low/mid/high 4/4/0); E1 1/8, E1b 2/8; both 0, only E1 1, only E1b 2, neither 5; McNemar p=1
+   E1b vs E1d: 25 shared scenes (rows low/mid/high 6/12/7); E1b 3/25, E1d 12/25; both 2, only E1b 1, only E1d 10, neither 12; McNemar p=0.0117
+   E1b vs E1c: 21 shared scenes (rows low/mid/high 9/7/5); E1b 4/21, E1c 5/21; both 2, only E1b 2, only E1c 3, neither 14; McNemar p=1
+   E1 vs E1d: 16 shared scenes (rows low/mid/high 5/5/6); E1 1/16, E1d 3/16; both 1, only E1 0, only E1d 2, neither 13; McNemar p=0.5

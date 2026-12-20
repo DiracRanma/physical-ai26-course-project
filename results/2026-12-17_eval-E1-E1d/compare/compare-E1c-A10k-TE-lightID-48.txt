@@ -1,0 +1,61 @@
+Store   : stores/toy-blocks-merged-62-20261212
+Spec    : object_pose
+Rollout : E1c-A10k-TE-lightID-48  (eval/toy_blocks_eval_lightID.py, seed 42)
+Runs    : 48 finished, 10 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 9/9 sampled cells, 48/48 runs (100%)
+  success: 10/48 covered vs 0/0 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 9/9 sampled cells, 48/48 runs (100%)
+  success: 10/48 covered vs 0/0 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 9/9 sampled cells, 48/48 runs (100%)
+  success: 10/48 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 48/48 runs (100%)
+  success 10/48 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+Store   : stores/toy-blocks-merged-62-20261212
+Spec    : image_augmentation
+Rollout : E1c-A10k-TE-lightID-48  (eval/toy_blocks_eval_lightID.py, seed 42)
+Runs    : 48 finished, 10 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 3 episodes each
+  covered: 46/48 runs (96%)
+  success: 10/46 covered vs 0/2 not covered
+
+In distribution (covered on every axis: image_augmentation): 46/48 runs (96%)
+  success 10/46 in distribution vs 0/2 outside
+
+Lighting: where to record more episodes:
+  rect_light: record more episodes with intensity 4333.33..6166.67 and 4166.67..5333.33 K (has 0, needs 3; 2 run(s), 2 failed)
+
+WARNING   'rect_light': 2 run(s) started with lighting the dataset does not cover (2 failed)  [rect_light/cell/(1, 1)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : E1c-A10k-TE-lightID-48
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 46/48 runs (96%)
+  success 10/46 in distribution vs 0/2 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/toy-blocks-merged-62-20261212/findings/
+Figures written to stores/toy-blocks-merged-62-20261212/figures/compare/ (4):
+  stores/toy-blocks-merged-62-20261212/figures/compare/object_pose__E1c-A10k-TE-lightID-48__blue_block.png
+  stores/toy-blocks-merged-62-20261212/figures/compare/object_pose__E1c-A10k-TE-lightID-48__green_block.png
+  stores/toy-blocks-merged-62-20261212/figures/compare/object_pose__E1c-A10k-TE-lightID-48__red_block.png
+  stores/toy-blocks-merged-62-20261212/figures/compare/image_augmentation__E1c-A10k-TE-lightID-48__rect_light.png

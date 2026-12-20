@@ -1,0 +1,38 @@
+== E1c-A10k-TE-lightID-48 (checkpoint checkpoints/A10k-te): 10/48 (21%)
+  [green_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:     0/6 (0%)     0/3 (0%)     0/8 (0%)
+    dy -10..+10:     0/2 (0%)     0/4 (0%)     0/6 (0%)
+    dy -30..-10:    4/6 (67%)    4/8 (50%)    2/5 (40%)
+    dx -30..-10 mm: 4/14 vs rest 6/34  Fisher p=0.4480
+    dx -10..+10 mm: 4/15 vs rest 6/33  Fisher p=0.7028
+    dx +10..+30 mm: 2/19 vs rest 8/29  Fisher p=0.2762
+    dy -30..-10 mm: 10/19 vs rest 0/29  Fisher p=0.0000  <-- p<0.05
+    dy -10..+10 mm: 0/12 vs rest 10/36  Fisher p=0.0481  <-- p<0.05
+    dy +10..+30 mm: 0/17 vs rest 10/31  Fisher p=0.0086  <-- p<0.05
+  [blue_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:    2/3 (67%)   2/12 (17%)    1/5 (20%)
+    dy -10..+10:   2/2 (100%)     0/9 (0%)     0/4 (0%)
+    dy -30..-10:     0/5 (0%)    2/6 (33%)    1/2 (50%)
+    dx -30..-10 mm: 4/10 vs rest 6/38  Fisher p=0.1828
+    dx -10..+10 mm: 4/27 vs rest 6/21  Fisher p=0.2974
+    dx +10..+30 mm: 2/11 vs rest 8/37  Fisher p=1.0000
+    dy -30..-10 mm: 3/13 vs rest 7/35  Fisher p=1.0000
+    dy -10..+10 mm: 2/15 vs rest 8/33  Fisher p=0.4717
+    dy +10..+30 mm: 5/20 vs rest 5/28  Fisher p=0.7209
+  [red_block] success per cell (rows: dy high->low, cols: dx low->high, mm from nominal)
+    dy +10..+30:     0/2 (0%)    1/6 (17%)     0/7 (0%)
+    dy -10..+10:    1/5 (20%)    2/6 (33%)     0/2 (0%)
+    dy -30..-10:    2/7 (29%)    1/2 (50%)   3/11 (27%)
+    dx -30..-10 mm: 3/14 vs rest 7/34  Fisher p=1.0000
+    dx -10..+10 mm: 4/14 vs rest 6/34  Fisher p=0.4480
+    dx +10..+30 mm: 3/20 vs rest 7/28  Fisher p=0.4880
+    dy -30..-10 mm: 6/20 vs rest 4/28  Fisher p=0.2816
+    dy -10..+10 mm: 3/13 vs rest 7/35  Fisher p=1.0000
+    dy +10..+30 mm: 1/15 vs rest 9/33  Fisher p=0.1398
+  [lighting]
+    temperature 4167..5333: 0/2 vs rest 10/46  Fisher p=1.0000
+    temperature 5333..6500: 10/46 vs rest 0/2  Fisher p=1.0000
+    lighting covered by training data: 10/46 (22%)  vs not covered: 0/2 (0%)
+
+Note: many cells and bins are tested, so treat single p<0.05 results with care;
+an effect is credible when it repeats in each log separately.

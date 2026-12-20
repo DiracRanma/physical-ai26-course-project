@@ -1,0 +1,127 @@
+{
+  "_note": "Public copy: per-record entries of Cloud's runs and of private datasets were removed on 2026-12-23; the aggregate numbers are unchanged.",
+  "pairing": {
+    "tolerance": {
+      "pos_mm": 0.1,
+      "light": 1.0
+    },
+    "pairs": 44,
+    "ella_only": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "categories": {
+      "both_failed": 7,
+      "mixed": 2,
+      "both_succeeded": 35
+    },
+    "nearest_cloud_start_for_unpaired_ella_max_abs_mm_range": [
+      15.36,
+      16.92
+    ],
+    "n_ella_only": 4,
+    "n_cloud_only": 4
+  },
+  "tests": {
+    "R42-Ella": {
+      "n_fail": 9,
+      "n_ok": 39,
+      "median_fail": 3.818129187804849,
+      "median_ok": 3.7955596213932794,
+      "max_fail": 6.041782148131315,
+      "max_ok": 6.276552328059715,
+      "U": 187.0,
+      "p_greater": 0.38569498145682496,
+      "p_two_sided": 0.7713899629136499,
+      "auc_fail_farther": 0.5327635327635327
+    },
+    "R42-Cloud": {
+      "n_fail": 8,
+      "n_ok": 40,
+      "median_fail": 4.282521237632885,
+      "median_ok": 3.886248291632592,
+      "max_fail": 6.041782148131315,
+      "max_ok": 6.276552328059715,
+      "U": 198.0,
+      "p_greater": 0.1529153884533743,
+      "p_two_sided": 0.3058307769067486,
+      "auc_fail_farther": 0.61875
+    },
+    "R53": {
+      "n_fail": 4,
+      "n_ok": 44,
+      "median_fail": 1.6371109834175703,
+      "median_ok": 4.201103116518446,
+      "max_fail": 4.47808417785934,
+      "max_ok": 6.197020113217347,
+      "U": 35.0,
+      "p_greater": 0.9784921369102683,
+      "p_two_sided": 0.04754856614246069,
+      "auc_fail_farther": 0.19886363636363635
+    },
+    "combined (144 episodes)": {
+      "n_fail": 21,
+      "n_ok": 123,
+      "median_fail": 3.818129187804849,
+      "median_ok": 4.091516772266352,
+      "max_fail": 6.041782148131315,
+      "max_ok": 6.276552328059715,
+      "U": 1281.0,
+      "p_greater": 0.5248248026849818,
+      "p_two_sided": 0.954858935267557,
+      "auc_fail_farther": 0.4959349593495935
+    },
+    "one per start (a paired R42 start counts as failed if either run failed)": {
+      "n_fail": 14,
+      "n_ok": 86,
+      "median_fail": 3.66861658423819,
+      "median_ok": 4.1464665916224615,
+      "max_fail": 6.041782148131315,
+      "max_ok": 6.276552328059715,
+      "U": 536.0,
+      "p_greater": 0.7455654526024121,
+      "p_two_sided": 0.5152622325866869,
+      "auc_fail_farther": 0.44518272425249167
+    }
+  },
+  "training_light_cells": {
+    "I1T2": 62,
+    "I2T2": 3,
+    "I0T0": 3,
+    "I1T0": 3,
+    "I2T0": 3,
+    "I0T1": 3,
+    "I1T1": 3,
+    "I2T1": 3,
+    "I0T2": 3
+  },
+  "training_starts": {
+    "merged-62": 62,
+    "lighting-24": 24
+  },
+  "state_gap": {
+    "merged-62": {
+      "episodes": 62,
+      "episodes_with_segment": 0,
+      "segments": 0,
+      "frames_below_5mm": 0,
+      "min_opening_mm": 28.894615173339844
+    },
+    "lighting-24": {
+      "episodes": 24,
+      "episodes_with_segment": 0,
+      "segments": 0,
+      "frames_below_5mm": 0,
+      "min_opening_mm": 28.375741958618164
+    },
+    "R40": {
+      "episodes": 3,
+      "episodes_with_segment": 0,
+      "segments": 0,
+      "frames_below_5mm": 0,
+      "min_opening_mm": 32.065162658691406
+    }
+  }
+}

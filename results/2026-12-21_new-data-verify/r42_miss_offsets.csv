@@ -1,0 +1,8 @@
+r42_episode,episode,start_dx_mm,start_dy_mm,close_index,outcome,t_close_s,t_shut_s,frame,fps,green_visible,green_clipped,dx_mm,dy_mm,dz_mm,dxy_mm,green_px_from_centre,green_area_px
+1,episode-02,14.2,-5.6,0,empty,7.0,7.0,84,12.0,True,False,11.18,-12.64,-9.33,16.88,75.45,53150.0
+12,episode-13,13.7,-5.9,0,empty,6.0,6.0,72,12.0,True,False,11.45,-11.53,-7.51,16.25,77.94,52203.0
+20,episode-21,-29.8,-7.4,0,empty,6.5,7.0,84,12.0,True,False,-20.86,-17.2,68.72,27.04,46.52,12796.0
+23,episode-24,-16.8,-22.3,0,empty,6.5,6.5,78,12.0,True,False,16.95,-9.65,-4.38,19.51,97.73,51227.0
+29,episode-30,19.4,-14.8,0,empty,5.5,6.0,72,12.0,True,False,4.16,-19.01,-17.63,19.46,38.11,55817.0
+30,episode-31,-26.5,-9.8,0,empty,6.5,7.0,84,12.0,True,False,-24.02,-32.39,-3.57,40.32,94.64,49128.0
+37,episode-38,-29.0,-23.7,0,empty,5.5,6.0,72,12.0,True,False,-1.66,-19.75,-16.14,19.82,19.74,50832.0

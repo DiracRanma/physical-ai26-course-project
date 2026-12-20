@@ -1,0 +1,5 @@
+set,episodes,succeeded,closes,lifts,empty,empty_per_ep,empty_reopened,empty_to_box,empty_reopen_over_box,s_to_reopen,ends_closed_no_lift,last_hold_s,first_close_s,reopen_ratio
+Cloud A10K,6,0,7,2,5,0.83,0,0,0,,5,53.0,6.42,0.0
+Cloud A20K,6,0,6,0,6,1.0,0,0,0,,6,51.75,7.75,0.0
+Cloud A50K,6,0,37,2,35,5.83,31,0,0,7.33,4,15.0,7.5,0.89
+Ella E1b,8,2,20,8,12,1.5,8,8,7,12.08,4,25.75,4.75,0.67

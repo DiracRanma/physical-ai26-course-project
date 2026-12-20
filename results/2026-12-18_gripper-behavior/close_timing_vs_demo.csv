@@ -1,0 +1,21 @@
+group,checkpoint,episode,t_close,t_reopen,reopened,duration_s,settled_w_m,max_rise_m,outcome,block,min_tcp_box_dist_m,visited_box,reopen_over_box,set,slot,offset_s,abs_offset_s
+"Ella E1b (TE, horizon 1)",A10K-te,episode-01,5.5,,False,54.0,0.0,0.0002300105988979,empty,,,False,False,Ella E1b,1,-1.25,1.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-02,5.0,16.5,True,11.5,0.0,1.7117708921432495e-05,empty,,,True,True,Ella E1b,1,-1.75,1.75
+"Ella E1b (TE, horizon 1)",A10K-te,episode-02,20.5,26.5,True,6.0,0.021,0.2655452955514192,lift,blue,,True,True,Ella E1b,2,0.25,0.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-02,32.5,,False,27.0,0.0,0.0037792697548866,empty,,,False,False,Ella E1b,3,-1.25,1.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-03,5.5,12.0,True,6.5,0.027,0.2115103863179683,lift,green,,True,True,Ella E1b,1,-1.25,1.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-03,18.5,25.0,True,6.5,0.023,0.3020707536488771,lift,blue,,True,True,Ella E1b,2,-1.75,1.75
+"Ella E1b (TE, horizon 1)",A10K-te,episode-03,31.0,,False,6.0,0.024,0.281845809542574,lift,red,,True,False,Ella E1b,3,-2.75,2.75
+"Ella E1b (TE, horizon 1)",A10K-te,episode-04,5.5,14.5,True,9.0,0.0,0.0058607067912817,empty,,,True,True,Ella E1b,1,-1.25,1.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-04,19.5,27.0,True,7.5,0.0,3.296881914138794e-07,empty,,,True,True,Ella E1b,2,-0.75,0.75
+"Ella E1b (TE, horizon 1)",A10K-te,episode-04,31.0,55.5,True,24.5,0.0,3.9674341678619385e-07,empty,,,True,True,Ella E1b,3,-2.75,2.75
+"Ella E1b (TE, horizon 1)",A10K-te,episode-05,5.0,19.0,True,14.0,0.0,6.258487701416016e-07,empty,,,True,False,Ella E1b,1,-1.75,1.75
+"Ella E1b (TE, horizon 1)",A10K-te,episode-05,25.5,,False,34.0,0.0,6.644986569881439e-07,empty,,,False,False,Ella E1b,2,5.25,5.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-06,4.5,16.5,True,12.0,0.0,2.0302832126617434e-07,empty,,,True,True,Ella E1b,1,-2.25,2.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-06,21.5,28.5,True,7.0,0.0,1.0989606380462646e-07,empty,,,True,True,Ella E1b,2,1.25,1.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-06,34.0,40.0,True,6.0,0.022,0.2418105658143758,lift,blue,,True,True,Ella E1b,3,0.25,0.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-06,46.0,54.5,True,8.5,0.0,0.0026720091700553,empty,,,True,True,Ella E1b,3,12.25,12.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-07,4.5,11.0,True,6.5,0.028,0.2050748914480209,lift,green,,True,True,Ella E1b,1,-2.25,2.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-07,17.5,24.0,True,6.5,0.023,0.3043884187936783,lift,blue,,True,True,Ella E1b,2,-2.75,2.75
+"Ella E1b (TE, horizon 1)",A10K-te,episode-07,29.5,,False,6.0,0.023,0.2793815430486575,lift,red,,True,False,Ella E1b,3,-4.25,4.25
+"Ella E1b (TE, horizon 1)",A10K-te,episode-08,2.5,,False,57.0,0.0,7.82310962677002e-08,empty,,,False,False,Ella E1b,1,-4.25,4.25

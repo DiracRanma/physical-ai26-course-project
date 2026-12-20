@@ -1,0 +1,45 @@
+== 7. Green-bridge pushes in Ella's 8 recorded episodes (A10k-te, TE horizon 1)
+
+-- episode-01 failed: green start dx +6.8 dy -29.4 mm (low row); closes at 5.5 s empty
+   push 1: t 5.00-6.00 s  vector (+32.8, +42.7) mm = 54 mm at +52 deg  -> ends at dx +39.6 dy +13.3  (close nearby: 5.5 s empty)
+
+-- episode-02 failed: green start dx +14.2 dy -5.6 mm (mid row); closes at 5.0 s empty, 20.5 s lift/blue, 32.5 s empty
+   push 1: t 4.75-5.25 s  vector (+21.3, +32.6) mm = 39 mm at +57 deg  -> ends at dx +36.0 dy +27.7  (close nearby: 5.0 s empty)
+   push 2: t 31.75-32.75 s  vector (-20.6, +8.8) mm = 22 mm at +157 deg  -> ends at dx +15.4 dy +36.5  (close nearby: 32.5 s empty)
+
+-- episode-03 succeeded: green start dx +19.8 dy -27.9 mm (low row); closes at 5.5 s lift/green, 18.5 s lift/blue, 31.0 s lift/red
+   push 1: t 4.75-5.75 s  vector (+15.3, +8.0) mm = 17 mm at +28 deg  -> ends at dx +35.1 dy -19.9  (close nearby: 5.5 s lift)
+
+-- episode-04 failed: green start dx +0.8 dy -17.6 mm (low row); closes at 5.5 s empty, 19.5 s empty, 31.0 s empty
+   push 1: t 5.00-6.00 s  vector (+2.5, +5.5) mm = 6 mm at +66 deg  -> ends at dx +3.3 dy -12.1  (close nearby: 5.5 s empty)
+
+-- episode-05 failed: green start dx -14.0 dy -25.3 mm (low row); closes at 5.0 s empty, 25.5 s empty
+   push 1: t 4.50-5.25 s  vector (+30.8, +41.8) mm = 52 mm at +54 deg  -> ends at dx +16.8 dy +16.5  (close nearby: 5.0 s empty)
+   push 2: t 24.75-25.50 s  vector (+18.7, +28.7) mm = 34 mm at +57 deg  -> ends at dx +35.5 dy +45.1  (close nearby: 25.5 s empty)
+
+-- episode-06 failed: green start dx -22.9 dy -14.4 mm (low row); closes at 4.5 s empty, 21.5 s empty, 34.0 s lift/blue, 46.0 s empty, 59.5 s truncated
+   push 1: t 4.00-4.50 s  vector (+34.7, +44.1) mm = 56 mm at +52 deg  -> ends at dx +11.9 dy +30.7  (close nearby: 4.5 s empty)
+   push 2: t 45.25-46.75 s  vector (-2.1, -0.6) mm = 2 mm at -164 deg  -> ends at dx +10.1 dy +30.4  (close nearby: 46.0 s empty)
+   push 3: t 59.25-59.50 s  vector (+2.7, -4.1) mm = 5 mm at -57 deg  -> ends at dx +13.5 dy +25.9  (close nearby: 59.5 s truncated)
+
+-- episode-07 succeeded: green start dx -7.5 dy +16.8 mm (high row); closes at 4.5 s lift/green, 17.5 s lift/blue, 29.5 s lift/red
+
+-- episode-08 failed: green start dx -7.2 dy +17.4 mm (high row); closes at 2.5 s empty
+   push 1: t 2.00-2.75 s  vector (-31.1, +13.0) mm = 34 mm at +157 deg  -> ends at dx -38.3 dy +30.7  (close nearby: 2.5 s empty)
+
+-- first push >= 10 mm per episode (before any green lift): 6 episodes
+   all (n=6): push vector mean (+17.3, +30.4) mm, sd (24.9, 16.0); angles [28, 52, 52, 54, 57, 157] deg
+      start sd (16.8, 18.1) mm  ->  end sd (29.3, 19.3) mm
+      slope end~start: x +0.92, y +0.68   slope push~start: x -0.08, y -0.32   (fixed world point: end slope ~0, push slope ~-1; fixed offset: end slope ~1, push slope ~0)
+   failed episodes only (n=5): push vector mean (+17.7, +34.8) mm, sd (27.8, 13.0); angles [52, 52, 54, 57, 157] deg
+      start sd (15.2, 18.7) mm  ->  end sd (31.2, 8.3) mm
+      slope end~start: x +0.93, y +0.36   slope push~start: x -0.07, y -0.64   (fixed world point: end slope ~0, push slope ~-1; fixed offset: end slope ~1, push slope ~0)
+   failed, without pushes before 3.5 s (episode-08) (n=4): push vector mean (+29.9, +40.3) mm, sd (6.0, 5.2); angles [52, 52, 54, 57] deg
+      start sd (17.5, 11.2) mm  ->  end sd (13.8, 8.4) mm
+      slope end~start: x +0.75, y +0.68   slope push~start: x -0.25, y -0.33   (fixed world point: end slope ~0, push slope ~-1; fixed offset: end slope ~1, push slope ~0)
+
+== Front camera axes in world coordinates (opengl convention, from the task config)
+   image_right  (-1.000, -0.000, +0.000)
+   image_up     (+0.000, -0.320, +0.947)
+   forward      (+0.000, -0.947, -0.320)
+   -> image left = world +x; image down / toward the camera = world +y; the camera looks along -y, so a world -y offset shows mainly as depth, not as left/right

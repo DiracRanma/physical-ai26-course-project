@@ -42,3 +42,42 @@ stores/*
 # Private external task files
 private_tasks/*
 !private_tasks/.gitkeep
+
+# Copies of Cloud's private HF data, and per-frame data / video frames derived from it.
+# Kept locally in outputs/cloud-private/ (git-ignored); see the READMEs for repo and revision.
+results/2026-12-16_failure-taxonomy/contact_sheets/
+results/2026-12-18_gripper-behavior/cloud_*.csv
+results/2026-12-18_gripper-behavior/video_check_cloud_vs_truth.png
+results/2026-12-18_gripper-behavior/video_validation.csv
+results/2026-12-21_new-data-verify/raw/hf_files.json
+results/2026-12-21_new-data-verify/raw/r64-normal12-manifest/
+results/2026-12-21_verify-final/raw/cloud-r64-seed42/
+results/2026-12-21_verify-final/raw/r53-cloud-fixed48/
+results/2026-12-22_yaw72-verify/figures/extra-approach-frames.jpg
+e3/miss_offsets_validation.csv
+# Per-episode files of Cloud's runs and of private training data (kept locally, not published)
+e2t2/r42_reference_starts.json
+results/2026-12-16_demo-quality-62/per_episode.csv
+results/2026-12-16_failure-taxonomy/failure_taxonomy.csv
+results/2026-12-16_vision-check/demo_offsets.csv
+results/2026-12-16_vision-check/rollout_offsets.csv
+results/2026-12-18_covariate-check/merged62_green*.csv
+results/2026-12-18_gripper-behavior/demo_close_times.csv
+results/2026-12-19_store-verify/raw/verify-merged62.*
+results/2026-12-19_store-verify/raw/verify-light24.*
+results/2026-12-21_new-data-verify/normal12_manifest_check.json
+results/2026-12-21_verify-final/rerun_r64_pairs.csv
+# Figures that plot Cloud's runs or private training data one by one (kept locally, not published)
+results/2026-12-16_vision-check/tcp_vs_green.png
+results/2026-12-16_demo-quality-62/demo_quality.png
+results/2026-12-16_demo-quality-62/push_before_grasp.png
+results/2026-12-18_gripper-behavior/fig_b_metrics.png
+results/2026-12-21_new-data-verify/figures/regrasp-coverage.png
+e2/scenes_preview.png
+e3/miss_offsets.png
+results/2026-12-22_yaw72-verify/scenes_*.csv
+results/2026-12-22_yaw72-verify/first_grasp_acceptance.csv
+results/2026-12-22_yaw72-verify/nearest_*.csv
+results/2026-12-22_yaw72-verify/summary.json
+results/2026-12-22_yaw72-verify/figures/store-verify/
+results/2026-12-22_yaw72-verify/raw/dataset/
