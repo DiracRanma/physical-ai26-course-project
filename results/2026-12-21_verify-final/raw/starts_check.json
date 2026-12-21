@@ -1,0 +1,301 @@
+{
+  "ours": "/home/glows/physical-ai26-course-project/outputs/verify_final/V2-R42-50k-fixed48.jsonl",
+  "cloud": "/home/glows/verify_final/cloud-ref/evaluation-48.jsonl",
+  "matched": 48,
+  "scenes": 48,
+  "all_match": true,
+  "tolerance": {
+    "block_mm": 0.1,
+    "light": 1.0
+  },
+  "per_scene": [
+    {
+      "scene": "batch-01-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-01-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-01-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-01-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-02-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-02-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-02-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-02-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-03-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-03-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-03-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-03-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-04-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-04-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-04-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-04-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-05-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-05-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-05-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-05-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-06-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-06-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-06-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-06-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-07-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-07-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-07-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-07-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-08-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-08-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-08-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-08-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-09-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-09-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-09-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-09-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-10-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-10-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-10-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-10-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-11-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-11-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-11-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-11-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-12-1",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-12-2",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-12-3",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    },
+    {
+      "scene": "batch-12-4",
+      "block_max_diff_mm": 0.0,
+      "light_max_diff": 0.0,
+      "match": true
+    }
+  ]
+}

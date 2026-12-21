@@ -1,0 +1,86 @@
+Store   : stores/2026-12-21_new-data-verify/r63-pilot
+Spec    : object_pose
+Rollout : rollout  (eval/toy_blocks_collection_eval.py, seed 42)
+Runs    : 12 finished, 1 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 0/6 sampled cells, 0/12 runs (0%)
+  success: 0/0 covered vs 1/12 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 1/7 sampled cells, 1/12 runs (8%)
+  success: 0/1 covered vs 1/11 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 3 episodes each
+  covered: 1/6 sampled cells, 3/12 runs (25%)
+  success: 0/3 covered vs 1/9 not covered
+
+In distribution (covered on every axis: object_pose): 0/12 runs (0%)
+  success 0/0 in distribution vs 1/12 outside
+
+Record more episodes here (51 more at least; cells with failed rollout runs first):
+  blue_block cell (i=1, j=0) x=[3.320, 3.340] y=[0.790, 0.810] centre (3.330, 0.800): has 0, needs 3 more; 3 rollout run(s) started here, 3 failed
+  blue_block cell (i=0, j=1) x=[3.300, 3.320] y=[0.810, 0.830] centre (3.310, 0.820): has 0, needs 3 more; 3 rollout run(s) started here, 3 failed
+  green_block cell (i=1, j=0) x=[3.440, 3.460] y=[0.790, 0.810] centre (3.450, 0.800): has 0, needs 3 more; 3 rollout run(s) started here, 3 failed
+  red_block cell (i=1, j=2) x=[3.380, 3.400] y=[0.730, 0.750] centre (3.390, 0.740): has 0, needs 3 more; 3 rollout run(s) started here, 3 failed
+  blue_block cell (i=2, j=2) x=[3.340, 3.360] y=[0.830, 0.850] centre (3.350, 0.840): has 0, needs 3 more; 3 rollout run(s) started here, 2 failed
+  green_block cell (i=2, j=1) x=[3.460, 3.480] y=[0.810, 0.830] centre (3.470, 0.820): has 0, needs 3 more; 3 rollout run(s) started here, 2 failed
+  green_block cell (i=2, j=2) x=[3.460, 3.480] y=[0.830, 0.850] centre (3.470, 0.840): has 0, needs 3 more; 2 rollout run(s) started here, 2 failed
+  red_block cell (i=1, j=1) x=[3.380, 3.400] y=[0.710, 0.730] centre (3.390, 0.720): has 0, needs 3 more; 2 rollout run(s) started here, 2 failed
+  red_block cell (i=2, j=2) x=[3.400, 3.420] y=[0.730, 0.750] centre (3.410, 0.740): has 0, needs 3 more; 2 rollout run(s) started here, 2 failed
+  blue_block cell (i=2, j=0) x=[3.340, 3.360] y=[0.790, 0.810] centre (3.350, 0.800): has 0, needs 3 more; 1 rollout run(s) started here, 1 failed
+  blue_block cell (i=2, j=1) x=[3.340, 3.360] y=[0.810, 0.830] centre (3.350, 0.820): has 0, needs 3 more; 1 rollout run(s) started here, 1 failed
+  blue_block cell (i=0, j=2) x=[3.300, 3.320] y=[0.830, 0.850] centre (3.310, 0.840): has 0, needs 3 more; 1 rollout run(s) started here, 1 failed
+  green_block cell (i=2, j=0) x=[3.460, 3.480] y=[0.790, 0.810] centre (3.470, 0.800): has 0, needs 3 more; 1 rollout run(s) started here, 1 failed
+  green_block cell (i=0, j=1) x=[3.420, 3.440] y=[0.810, 0.830] centre (3.430, 0.820): has 0, needs 3 more; 1 rollout run(s) started here, 1 failed
+          ... and 4 more hint lines (all of them are in findings/*.ttl in the store)
+WARNING   'blue_block': 6 of 6 sampled cell(s) are not covered by the dataset (12 run(s), 11 failed)  [blue_block/cell/(1, 0), blue_block/cell/(2, 0), blue_block/cell/(0, 1) (+3 more)]
+WARNING   'green_block': 6 of 7 sampled cell(s) are not covered by the dataset (11 run(s), 10 failed)  [green_block/cell/(1, 0), green_block/cell/(2, 0), green_block/cell/(0, 1) (+3 more)]
+WARNING   'red_block': 5 of 6 sampled cell(s) are not covered by the dataset (9 run(s), 8 failed)  [red_block/cell/(0, 0), red_block/cell/(1, 1), red_block/cell/(2, 1) (+2 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+Store   : stores/2026-12-21_new-data-verify/r63-pilot
+Spec    : image_augmentation
+Rollout : rollout  (eval/toy_blocks_collection_eval.py, seed 42)
+Runs    : 12 finished, 1 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 3 episodes each
+  covered: 0/12 runs (0%)
+  success: 0/0 covered vs 1/12 not covered
+
+In distribution (covered on every axis: image_augmentation): 0/12 runs (0%)
+  success 0/0 in distribution vs 1/12 outside
+
+Lighting: where to record more episodes:
+  rect_light: record more episodes with intensity 6166.67..8000 and 4166.67..5333.33 K (has 0, needs 3; 2 run(s), 2 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 5333.33..6500 K (has 0, needs 3; 2 run(s), 2 failed)
+  rect_light: record more episodes with intensity 4333.33..6166.67 and 5333.33..6500 K (has 0, needs 3; 2 run(s), 2 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 5333.33..6500 K (has 0, needs 3; 2 run(s), 2 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 3000..4166.67 K (has 0, needs 3; 2 run(s), 1 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 4166.67..5333.33 K (has 0, needs 3; 1 run(s), 1 failed)
+  rect_light: record more episodes with intensity 4333.33..6166.67 and 4166.67..5333.33 K (has 0, needs 3; 1 run(s), 1 failed)
+
+WARNING   'rect_light': 12 run(s) started with lighting the dataset does not cover (11 failed)  [rect_light/cell/(1, 1), rect_light/cell/(0, 1), rect_light/cell/(1, 2) (+4 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : rollout
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 0/12 runs (0%)
+  success 0/0 in distribution vs 1/12 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/2026-12-21_new-data-verify/r63-pilot/findings/
+Figures written to stores/2026-12-21_new-data-verify/r63-pilot/figures/compare/ (4):
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/compare/object_pose__rollout__blue_block.png
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/compare/object_pose__rollout__green_block.png
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/compare/object_pose__rollout__red_block.png
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/compare/image_augmentation__rollout__rect_light.png

@@ -1,0 +1,80 @@
+{
+  "preregistration": "VERIFY_FINAL/PREREGISTRATION.md",
+  "names": [
+    "V1-R53=V1-R53-50k-seed42-48",
+    "V1-R64=V1-R64-ft5k-seed42-48",
+    "V2-R42=V2-R42-50k-fixed48",
+    "V2-E2t2=V2-E2t2-50k-fixed48"
+  ],
+  "V1": {
+    "R53": {
+      "successes": 45,
+      "episodes": 48,
+      "reported": 44,
+      "difference": 1,
+      "verdict": "consistent (within 3 episodes)",
+      "reported_source": "Cloud's 48 fixed scenes (seeds 532901-532912), also used to choose the 50K checkpoint"
+    },
+    "R64": {
+      "successes": 46,
+      "episodes": 48,
+      "reported": 45,
+      "difference": 1,
+      "verdict": "consistent (within 3 episodes)",
+      "reported_source": "seed 26021948 (toy-blocks-r64-firstgrasp-regrasp-kd-data-20261220, eval/public48-ft5k)"
+    }
+  },
+  "V2": {
+    "paired": 48,
+    "excluded": [],
+    "R42_successes": 39,
+    "E2t2_successes": 37,
+    "b_only_E2t2": [
+      "batch-01-1",
+      "batch-05-4",
+      "batch-07-1",
+      "batch-09-4",
+      "batch-11-2",
+      "batch-12-1"
+    ],
+    "c_only_R42": [
+      "batch-02-2",
+      "batch-04-2",
+      "batch-09-3",
+      "batch-10-2",
+      "batch-10-3",
+      "batch-11-4",
+      "batch-12-3",
+      "batch-12-4"
+    ],
+    "mcnemar_exact_p": 0.79052734375,
+    "R42_failed_paired": 9,
+    "E2t2_success_among_R42_failed": 6,
+    "recovery": {
+      "E2t2": {
+        "available": true,
+        "count": 0,
+        "episodes": []
+      },
+      "R42": {
+        "available": true,
+        "count": 0,
+        "episodes": []
+      }
+    },
+    "decision": "no measurable effect (|b - c| <= 2)"
+  },
+  "starts_check": {
+    "matched": 48,
+    "scenes": 48,
+    "all_match": true,
+    "tolerance": {
+      "block_mm": 0.1,
+      "light": 1.0
+    }
+  },
+  "V2_R53": {
+    "run": false,
+    "reason": "all 48 V2-R42 starts match Cloud's R53 evaluation-48.jsonl"
+  }
+}

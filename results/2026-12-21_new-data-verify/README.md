@@ -7,7 +7,7 @@ Cloud added two new datasets to the R59 and R64 training runs. This experiment d
 
 ## Date, status
 - Date: 2026-12-21
-- Status: done (awaiting human review). On 2026-12-21 the miss-offset estimates for the 7 episodes that failed in both R42 runs were added (wrist video, see "(a)").
+- Status: done (awaiting human review). On 2026-12-21 the miss-offset estimates for the 7 episodes that failed in both R42 runs were added (wrist video, see "(a)"). Also on 2026-12-21, the checksum list Cloud added for R64's normal 12 (`verification/normal12/` at R64 revision `e6e2cdb`) was checked independently (see "Checksums of R64 t1 and normal 12").
 
 ## Inputs
 All sources are in the HF organisation `physical-ai26-toy-blocks` (private). On 2026-12-21 only the non-video files were downloaded (R59 2.1 MB, R64 17 MB); **no videos were downloaded**. The videos not downloaded are R59's 16 (100.3 MB) and R64's 24 (612.9 MB). Video SHA-256 values were compared using HF's LFS metadata, reading only the metadata, not the content.
@@ -18,7 +18,8 @@ All sources are in the HF organisation `physical-ai26-toy-blocks` (private). On 
 | R64 r63 | `r63/` in `toy-blocks-r64-firstgrasp-regrasp-kd-data-20261220` (`0b6c7f9`) | `toy-blocks-r63-first-grasp-pilot-3` (3 episodes) + `pilot30-3` (2 episodes) | two LeRobot v3 directories |
 | R64 recovery | same repo, `recovery/recovery-return-dagger-{far-pilot,distance-bands}/results/T0xx/` | 8 re-grasp segments | same as R59 |
 | R64 t1 | same repo, `t1/` | T1's trial + part1 (data, meta, videos, some logs) | LeRobot v3 |
-| R64 normal 12 | same repo; `sources.json` lists only repo, revision and episode indices | 6 merged-62 episodes and 6 lighting-24 episodes (indices not listed here) | no files included |
+| R64 normal 12 | same repo; `sources.json` lists only repo, revision and episode indices | 6 merged-62 episodes and 6 lighting-24 episodes (indices not listed here) | no data files included |
+| R64 normal 12 checklist | same repo, `verification/normal12/` at revision `e6e2cdbb0cfa0b22defd9085bb61c99120e56399` (`e6e2cdb`, 2026-12-21, added after `0b6c7f9`) | `episodes.json` (per episode: source revision, Parquet row range, front/wrist video file and time range), `base62.sha256` (12 files), `light24.sha256` (8 files), `README.md` | downloaded to `outputs/r64-normal12/` (13.5 KB); not included in the repo |
 
 Reference data:
 - t2: `{trial,part1}-logs/t2_check.json` and each scene's `summary.json` from `toy-blocks-t2-recovery` (already downloaded in 09).
@@ -57,6 +58,10 @@ uv run python scripts/analysis/r42_miss_estimate.py --videos outputs/ella-videos
     --out results/2026-12-21_new-data-verify
 # 4. structure / SHA-256 / comparisons, miss offsets, figures (reads step 3's r42_miss_offsets.csv)
 uv run python scripts/analysis/new_data_verify.py summary --out results/2026-12-21_new-data-verify
+# 5. normal-12 checklist (R64 revision e6e2cdb): download the 4 manifest files, then check the 20 hashes and the 12 row ranges
+uv run python -c "import sys; from huggingface_hub import snapshot_download as s; s('physical-ai26-toy-blocks/'+sys.argv[1], repo_type='dataset', revision='e6e2cdbb0cfa0b22defd9085bb61c99120e56399', allow_patterns=['verification/normal12/*'], local_dir=sys.argv[2])" $R64 outputs/r64-normal12
+uv run python scripts/analysis/normal12_manifest_check.py outputs/r64-normal12/verification/normal12 . \
+    results/2026-12-21_new-data-verify/normal12_manifest_check.json   # not included in the repository
 ```
 
 ## Outputs
@@ -71,6 +76,8 @@ uv run python scripts/analysis/new_data_verify.py summary --out results/2026-12-
 | `r42_miss_offsets.csv`, `r42_miss_estimate.json` | estimated offsets of the first close in the 7 R42 episodes; estimator settings, error, reproduction check (`scripts/analysis/r42_miss_estimate.py`) |
 | `figures/r42-first-close-frames.png` | the 7 wrist frames used for the estimate (at the moment the fingers shut) |
 | `figures/r63-all/` | r63 coverage heatmaps drawn by store.py |
+| `raw/r64-normal12-manifest/` | not included: Cloud's normal-12 checklist (private HF dataset `physical-ai26-toy-blocks/toy-blocks-r64-firstgrasp-regrasp-kd-data-20261220`, revision `e6e2cdbb0cfa0b22defd9085bb61c99120e56399`, `verification/normal12/`) |
+| `normal12_manifest_check.json` | not included: per-file and per-episode checks of Cloud's normal-12 checklist (private HF dataset `physical-ai26-toy-blocks/toy-blocks-r64-firstgrasp-regrasp-kd-data-20261220`, revision `e6e2cdbb0cfa0b22defd9085bb61c99120e56399`), written by `scripts/analysis/normal12_manifest_check.py`; the totals are in "Checksums of R64 t1 and normal 12" below |
 
 Definitions:
 - **Miss offset**: TCP minus the green-bridge root position (mm) at the moment the fingers shut. Same definition as `e3/miss_offsets.py` and `miss.actual_mm` in t2's `summary.json`.
@@ -86,7 +93,7 @@ Definitions:
 | R64 recovery | 8 segments | same as R59 | SHA-256 compared file by file with R59 | **40/40 files identical** (3 local files + 2 videos per segment); `recovery-manifest.json` is bit-identical to R59's `training-manifest.json` | — / 0 | same as R59 |
 | R64 r63 | 5 | 12,875 (2,575 each) | store.py verify/compare + integrity | all integrity checks pass; verify fails | 32 / 0 | normal start: fingers open, all 3 closes lift a block, no empty grasps |
 | R64 t1 | 24 | 61,800 | SHA-256 compared with the original `toy-blocks-t1-green-rows` | **20/20 files identical**: 16 local files compared by sha256, 4 videos by LFS sha256 | — / 0 | (same as t1 in 09) |
-| R64 normal 12 | 6 + 6 | — | R64 includes no files, so only the pinned revision can be compared | pinned revision = current main = the local copy verified in 09; 8 + 8 non-video files match, and the LFS sha256 of 7 + 3 videos is the same at the pinned revision and main | — / 0 | (same as 09) |
+| R64 normal 12 | 6 + 6 | 15,300 + 15,450 | Cloud's checklist (`verification/normal12/`, R64 `e6e2cdb`) checked against the source revisions | **20/20 SHA-256 match** (10 non-video files hashed locally, 10 videos via HF LFS sha256); **12/12 Parquet row ranges and video time ranges match**; frame counts equal 09's | — / 0 | (same as 09) |
 
 **No real errors were found.** All 32 violations of r63 are cells with fewer than 3 episodes: the 5 episodes have only 2 distinct starts, so each block is short in 8 cells and lighting is short in 8 cells. This is by design.
 
@@ -132,8 +139,14 @@ Definitions:
   - the original repo's main is now at `eabaa5c`, which only adds a `README.md`; the data files are unchanged.
   - R64 did not copy the original's other 1,734 files (per-scene logs, jpg snapshots); these are not training data.
 - **normal 12**:
-  - R64 includes neither these 12 episodes' files nor a checksum list for them. Its README says "matching local data and video checksums", but with no list to compare against, **this statement cannot be verified**.
-  - What can be verified: the revisions in `sources.json` (merged-62 `9970de4`, lighting-24 `be8e246`) are the current main of both repos, with no later commits. The local copies used in 09 were downloaded from these two revisions, and their 8 + 8 non-video files match the HF hashes. The LFS sha256 of the 7 + 3 videos is the same at the pinned revision and main.
+  - R64 includes none of these 12 episodes' files. Up to R64 revision `0b6c7f9` it also had no checksum list, so its README's "matching local data and video checksums" could not be verified. On 2026-12-21 Cloud added `verification/normal12/` in R64 revision **`e6e2cdbb0cfa0b22defd9085bb61c99120e56399`** (`e6e2cdb`): `episodes.json` plus SHA-256 lists for the 20 source files (`base62.sha256` 12, `light24.sha256` 8). Cloud states these were computed on its Mac backups and checked against the pinned Hub files. The checks below were done independently (`normal12_manifest_check.json`, not included).
+  - **Source revisions**: `episodes.json` names merged-62 `9970de4e9eed…` and lighting-24 `be8e24631f6b…`, the same as `sources.json`, with the same episode indices. Both are still the current main of their repos, and they are the revisions of the local copies verified in 09 (the commit in each file's HF download metadata).
+  - **SHA-256: 20/20 match.**
+    - 10 non-video files (data parquet, `meta/episodes` parquet, `info.json`, `stats.json`, `tasks.parquet` for each dataset): sha256 computed here from the local bytes of the 09 copies (downloaded from the pinned revisions); 10/10 equal the list. For the 8 parquet files the list also equals HF's LFS sha256.
+    - 10 videos (merged-62: front 0–3, wrist 0–2; lighting-24: front 0–1, wrist 0): compared with HF's LFS sha256 at the pinned revision (metadata only); 10/10 equal the list. **The video bytes were not downloaded** (1.37 GB), so their sha256 was not computed here.
+  - **Row ranges: 12/12 match.** For each episode, the rows with `index` in [`dataset_index_from`, `dataset_index_to_exclusive`) all have the listed `episode_index`, there are exactly `frames` of them, and they are all rows of that episode; `frame_index` runs 0…n−1; the range and length equal `meta/episodes`; no NaN in `observation.state`. Frame counts (merged-62: 5 × 2,575 and 1 × 2,425; lighting-24: 6 × 2,575) equal 09's per-episode frame counts (the per-episode entries are not included in the public `summary.json`).
+  - **Video time ranges: 24/24 match** `meta/episodes` (file index, `from_timestamp`, `to_timestamp`), and each range × 60 fps equals the episode's frame count. The frames themselves were not decoded.
+  - Not checked: `sampled_windows_10000_steps` (needs R64's `reproduce/sampling.npz`).
   - all episode indices are in range (0–61, 0–23).
 - **The 12 selected episodes**:
   - the 6 from merged-62 all have I1T2 lighting.
@@ -194,7 +207,7 @@ The figure `figures/regrasp-coverage.png` is not included (it draws each R59 epi
 - **No real errors were found in either dataset**:
   - R59: structure, dimensions, NaN and counts pass for all 8 segments; SHA-256 42/42 match.
   - R64: recovery is **the same batch** as R59 (40/40 files and the manifest identical); t1 is 20/20 identical to the original revision; r63 passes all integrity checks, and its 32 verify violations are due to the small episode count (by design).
-  - normal 12: R64's own checksum statement cannot be verified, but the revision it pins is the current main and the version verified in 09.
+  - normal 12: Cloud's checklist (R64 revision `e6e2cdb`, `verification/normal12/`) matches: 20/20 SHA-256 (the 10 videos compared with HF's LFS OID, not recomputed locally) and 12/12 row ranges; the source revisions equal `sources.json`, the current main and the version verified in 09.
 - **Do R59 + t2 cover both sides where R42 failed (by green-bridge start)**:
   - **The +x side is covered**: the 3 +x starts (1, 12, 29) each have 1–3 R59 segments and 1–2 t2 episodes within 10 mm.
   - **The −x side is only partly covered**: of the 4 −x starts (20, 23, 30, 37), only 37 has a t2 episode nearby (T2-02, 0.8 mm away); for 20, 23 and 30 the nearest re-grasp demos are 12–14 mm away and come from t2; R59's nearest are all more than 23 mm away.
@@ -222,7 +235,10 @@ The figure `figures/regrasp-coverage.png` is not included (it draws each R59 epi
 - **R59's "miss offset" uses the green bridge at the close as reference**: the bridge had already been pushed 6.5–20.6 mm. The version relative to the start position is `miss_vs_green_start_mm` in `summary.json`.
 - **t2's and R59's offsets differ in nature**: t2 is a script replaying Cloud/Ella miss points, with dz never reaching the planned value; R59 is a real policy miss. The R59 files do not state which model made the misses.
 - **No videos were downloaded**: the integrity of the R59 and R64 videos was checked only via HF's LFS sha256, without decoding them or checking frame counts and images.
-- **normal 12**: R64 includes neither the files nor a checksum list, so only the agreement of the pinned revision, the current main and 09's local copy can be confirmed. Whether the local copy R64 actually trained on (`/home/glows/...`) is the same cannot be verified from here; R64's `run.log` has `R64_DATA_PASS`, but that is Cloud's own record.
+- **normal 12** (checklist from R64 revision `e6e2cdbb0cfa0b22defd9085bb61c99120e56399`, `verification/normal12/`):
+  - **The 10 video SHA-256 values were not recomputed locally.** They were compared with the LFS OID that HF stores for each file at the pinned revision (merged-62 `9970de4`, lighting-24 `be8e246`). The LFS OID is the SHA-256 of the file content, but here it is HF's record, read as metadata; the videos were not downloaded (1.37 GB). Only the 10 non-video files were hashed from local bytes.
+  - **`sampled_windows_10000_steps` in `episodes.json` was not checked.** Checking it needs R64's `reproduce/sampling.npz`, which was not read this time.
+  - The list says the hashes come from Cloud's Mac backups. Whether the copy R64 actually trained on (`/home/glows/...`) has the same bytes still rests on Cloud's records (the list and `R64_DATA_PASS` in `run.log`).
 - **Nearest distances use only the green bridge (x, y)**: blue/red positions and lighting are not considered. The samples are very small (7 R42 starts that failed in both runs, 8 R59 segments, 16 t2 episodes). "Covered" uses a 10 mm threshold for description; it is not a preregistered rule.
 - **R64's evaluation results (`eval/`) were not checked**; they are outside the scope of this work.
 

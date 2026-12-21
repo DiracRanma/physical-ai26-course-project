@@ -1,0 +1,21 @@
+group,model,episode,n_close,n_empty,blocks_lifted,close_outcomes,first_empty_t_s,first_empty_kind,first_dx_mm,first_dy_mm,first_dxy_mm,first_above_cal_range,later_empty,later_empty_t_s,later_green_estimated,later_green_in_view,later_wrist_sees,later_kinds,green_lifted_in_episode
+V1-R53,R53 50K,episode-02,6,4,,empty;pinch;empty;empty;pinch;empty,5.0,"green, estimated",4.46,-18.56,19.09,False,3,18;33.5;51,0,0,blue;table only;table only,green not in view;green not in view;green not in view,False
+V1-R53,R53 50K,episode-24,4,2,"blue,red",empty;lift;lift;empty,5.0,"green, estimated",-13.33,-33.52,36.08,False,1,56,0,0,table only,green not in view,False
+V1-R53,R53 50K,episode-26,6,4,green,lift;empty;pinch;empty;empty;empty,18.5,green already lifted,,,,False,3,24.5;32.5;46.5,0,1,green+box;red;red,green already lifted;green already lifted;green already lifted,True
+V1-R64,R64 FT5K,episode-11,3,2,green,lift;empty;empty,18.5,green already lifted,,,,False,1,33.5,0,0,table only,green already lifted,True
+V1-R64,R64 FT5K,episode-26,4,3,green,lift;empty;empty;empty,18.5,green already lifted,,,,False,2,34;49,0,0,red;red,green already lifted;green already lifted,True
+V2-R42,R42 50K,episode-01,4,3,blue,empty;lift;empty;empty,7.0,"green, estimated",11.14,-12.96,17.09,False,2,33.5;39.5,0,0,table only;blue+box,green not in view;green not in view,False
+V2-R42,R42 50K,episode-17,6,5,,empty;empty;empty;pinch;empty;empty,7.0,"green, estimated",12.24,-11.76,16.97,False,4,19.5;32.5;45;58,0,0,blue;table only;table only;table only,green not in view;green not in view;green not in view;green not in view,False
+V2-R42,R42 50K,episode-20,4,2,"green,red",lift;empty;lift;empty,19.5,green already lifted,,,,False,1,49.5,0,0,table only,green already lifted,True
+V2-R42,R42 50K,episode-25,4,3,blue,empty;lift;empty;empty,7.0,green cut by image border,,,,False,2,32.5;48,0,0,red;table only,green not in view;green not in view,False
+V2-R42,R42 50K,episode-36,5,2,"blue,red",empty;lift;lift;empty;pinch,6.5,"green, estimated",-21.11,-26.48,33.87,False,1,47.5,0,0,table only,green not in view,False
+V2-R42,R42 50K,episode-41,4,2,"blue,red",empty;empty;lift;lift,7.0,"green, estimated",15.58,-10.32,18.69,False,1,12,0,0,box,green not in view,False
+V2-R42,R42 50K,episode-42,8,4,,empty;empty;pinch;empty;pinch;pinch;empty;pinch,6.5,"green, estimated",16.46,-10.98,19.79,False,3,19;33;47.5,0,0,blue;table only;table only,green not in view;green not in view;green not in view,False
+V2-R42,R42 50K,episode-46,5,4,green,lift;empty;empty;empty;empty,19.0,green already lifted,,,,False,3,32.5;46.5;53,0,1,red;red;green+box,green already lifted;green already lifted;green already lifted,True
+V2-E2t2,E2t2 50K,episode-06,9,5,,empty;pinch;empty;pinch;pinch;empty;pinch;empty;empty,5.5,"green, estimated",-10.88,-20.64,23.33,False,4,19;32.5;39;46,0,0,blue;blue;box;blue,green not in view;green not in view;green not in view;green not in view,False
+V2-E2t2,E2t2 50K,episode-14,6,3,green,lift;pinch;empty;pinch;empty;empty,18.5,green already lifted,,,,False,2,32;45.5,0,0,table only;table only,green already lifted;green already lifted,True
+V2-E2t2,E2t2 50K,episode-35,7,5,,empty;empty;empty;pinch;pinch;empty;empty,6.0,"green, estimated",-26.79,-32.21,41.9,False,4,13;19.5;32.5;46,0,0,box;blue;blue;table only,green not in view;green not in view;green not in view;green not in view,False
+V2-E2t2,E2t2 50K,episode-38,6,4,,empty;empty;pinch;empty;empty;pinch,5.5,"green, estimated",-10.68,-20.72,23.31,False,3,18.5;32.5;46.5,0,0,blue;table only;table only,green not in view;green not in view;green not in view,False
+V2-E2t2,E2t2 50K,episode-39,3,3,,empty;empty;empty,6.0,"green, estimated",-16.52,-20.94,26.67,False,2,19;33,0,0,blue;table only,green not in view;green not in view,False
+V2-E2t2,E2t2 50K,episode-47,6,5,blue,empty;empty;lift;empty;empty;empty,6.0,"green, estimated",-15.19,-17.71,23.33,False,4,12.5;32.5;39.5;47,0,0,box;red;blue+box;table only,green not in view;green not in view;green not in view;green not in view,False
+V2-E2t2,E2t2 50K,episode-48,5,2,"green,red",lift;empty;pinch;empty;lift,19.5,green already lifted,,,,False,1,25,0,1,green+box,green already lifted,True

@@ -1,0 +1,477 @@
+{
+ "_note": "Public copy: per-record entries of Cloud's runs and of private datasets were removed on 2026-12-23; the aggregate numbers are unchanged.",
+ "post_hoc_note": "retry, rerun and post_hoc_vs_R53 are post hoc (not in VERIFY_FINAL/PREREGISTRATION.md)",
+ "tables": {
+  "V1": {
+   "R53 50K (V1-R53, ours)": {
+    "successes": 45,
+    "episodes": 48,
+    "rate": 0.9375,
+    "wilson95": [
+     0.8316456194505365,
+     0.9785167670916107
+    ],
+    "source": "ours",
+    "failed_episodes": [
+     1,
+     23,
+     25
+    ],
+    "reported": 44,
+    "reported_source": "Cloud's 48 fixed scenes (seeds 532901-532912), also used to choose the 50K checkpoint",
+    "difference": 1,
+    "verdict": "consistent (within 3 episodes)",
+    "reported_wilson95": [
+     0.8044669820963272,
+     0.9671162431819081
+    ]
+   },
+   "R64 FT5K (V1-R64, ours)": {
+    "successes": 46,
+    "episodes": 48,
+    "rate": 0.9583333333333334,
+    "wilson95": [
+     0.8602434412954456,
+     0.9884981065106133
+    ],
+    "source": "ours",
+    "failed_episodes": [
+     10,
+     25
+    ],
+    "reported": 45,
+    "reported_source": "seed 26021948 (toy-blocks-r64-firstgrasp-regrasp-kd-data-20261220, eval/public48-ft5k)",
+    "difference": 1,
+    "verdict": "consistent (within 3 episodes)",
+    "reported_wilson95": [
+     0.8316456194505365,
+     0.9785167670916107
+    ]
+   },
+   "R64 FT5K (Cloud)": {
+    "successes": 44,
+    "episodes": 48,
+    "rate": 0.9166666666666666,
+    "wilson95": [
+     0.8044669820963272,
+     0.9671162431819081
+    ],
+    "source": "cloud"
+   },
+   "R64 FT10K (Cloud)": {
+    "successes": 39,
+    "episodes": 48,
+    "rate": 0.8125,
+    "wilson95": [
+     0.680601328507153,
+     0.8980860904515235
+    ],
+    "source": "cloud"
+   }
+  },
+  "V2": {
+   "paired": 48,
+   "excluded": [],
+   "both": 31,
+   "only_R42": 8,
+   "only_E2t2": 6,
+   "neither": 3,
+   "R42_successes": 39,
+   "E2t2_successes": 37,
+   "only_R42_scenes": [
+    "batch-02-2",
+    "batch-04-2",
+    "batch-09-3",
+    "batch-10-2",
+    "batch-10-3",
+    "batch-11-4",
+    "batch-12-3",
+    "batch-12-4"
+   ],
+   "only_E2t2_scenes": [
+    "batch-01-1",
+    "batch-05-4",
+    "batch-07-1",
+    "batch-09-4",
+    "batch-11-2",
+    "batch-12-1"
+   ],
+   "mcnemar_exact_p": 0.79052734375,
+   "b_minus_c": -2,
+   "decision_preregistered": "no measurable effect (|b - c| <= 2)",
+   "recovery": {
+    "E2t2": {
+     "available": true,
+     "count": 0,
+     "episodes": []
+    },
+    "R42": {
+     "available": true,
+     "count": 0,
+     "episodes": []
+    }
+   },
+   "E2t2_success_among_R42_failed": 6,
+   "R42_wilson95": [
+    0.680601328507153,
+    0.8980860904515235
+   ],
+   "E2t2_wilson95": [
+    0.6346073590999655,
+    0.8669217373308877
+   ],
+   "R53_cloud_wilson95": [
+    0.8044669820963272,
+    0.9671162431819081
+   ],
+   "R53_cloud_successes": 44
+  },
+  "post_hoc_vs_R53": {
+   "R42_vs_R53": {
+    "paired": 48,
+    "excluded": [],
+    "both": 37,
+    "only_R42": 2,
+    "only_R53": 7,
+    "neither": 2,
+    "R42_successes": 39,
+    "R53_successes": 44,
+    "mcnemar_exact_p": 0.1796875
+   },
+   "E2t2_vs_R53": {
+    "paired": 48,
+    "excluded": [],
+    "both": 34,
+    "only_E2t2": 3,
+    "only_R53": 10,
+    "neither": 1,
+    "E2t2_successes": 37,
+    "R53_successes": 44,
+    "mcnemar_exact_p": 0.09228515625
+   }
+  },
+  "starts_check": {
+   "matched": 48,
+   "scenes": 48,
+   "all_match": true,
+   "tolerance": {
+    "block_mm": 0.1,
+    "light": 1.0
+   }
+  }
+ },
+ "rerun": {
+  "R64_FT5K": {
+   "pairs": 40,
+   "both_succeeded": 38,
+   "only_ours": 0,
+   "only_cloud": 0,
+   "both_failed": 2,
+   "disagree": 0,
+   "unpaired_ours": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "unpaired_ours_status": [
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded"
+   ],
+   "pairs_same_episode_index": 40,
+   "ours_successes": 46,
+   "cloud_successes": 44
+  },
+  "R42_50K": {
+   "pairs": 44,
+   "both_succeeded": 35,
+   "only_ours": 1,
+   "only_cloud": 1,
+   "both_failed": 7,
+   "disagree": 2,
+   "source": "results/2026-12-19_failure-data-gap/episodes.csv"
+  },
+  "pooled": {
+   "pairs": 84,
+   "disagree": 2,
+   "rate": 0.023809523809523808,
+   "wilson95": [
+    0.006553902690167361,
+    0.08271441008569919
+   ]
+  },
+  "per_model_rate": {
+   "R64_FT5K": 0.0,
+   "R42_50K": 0.045454545454545456
+  }
+ },
+ "retry": {
+  "assumed_hand_yaw_deg": 103.57,
+  "error_miss_like_cloud_frames": {
+   "dx": {
+    "bias_mm": 6.991257368320227,
+    "mae_mm": 8.431618848365444
+   },
+   "dy": {
+    "bias_mm": 2.0691370574681294,
+    "mae_mm": 6.619540910506679
+   },
+   "dz": {
+    "bias_mm": -2.9068307360850043,
+    "mae_mm": 5.741192098321968
+   }
+  },
+  "miss_like_frames": 586,
+  "rules": {
+   "green_estimated": "green not lifted before t_close (block-positions, > 2 cm), green silhouette in view and not cut by the border, |dxy| < 60 mm",
+   "above_cal_range": "dz > 60 mm",
+   "in_view": ">= 400 px of the colour above the gripper strip (rows 0-419); box: >= 5% dark grey px"
+  },
+  "by_group": {
+   "V1-R53": {
+    "model": "R53 50K",
+    "regrasp_training": false,
+    "episodes": 3,
+    "empty_closes": 10,
+    "first_empty_green_estimated": 2,
+    "first_dxy_mm": [
+     19.09,
+     36.08
+    ],
+    "first_dxy_median_mm": 27.585,
+    "first_above_cal_range": 0,
+    "later_empty_closes": 7,
+    "later_green_estimated": 0,
+    "later_green_in_view": 1,
+    "later_by_kind": {
+     "green not in view": 4,
+     "green already lifted": 3
+    },
+    "later_by_wrist_view": {
+     "table only": 3,
+     "red": 2,
+     "blue": 1,
+     "green+box": 1
+    },
+    "later_close_times_s": [
+     18.0,
+     24.5,
+     32.5,
+     33.5,
+     46.5,
+     51.0,
+     56.0
+    ],
+    "episodes_with_two_green_estimates": 0,
+    "episodes_green_lifted_first_try": 1
+   },
+   "V1-R64": {
+    "model": "R64 FT5K",
+    "regrasp_training": true,
+    "episodes": 2,
+    "empty_closes": 5,
+    "first_empty_green_estimated": 0,
+    "first_dxy_mm": [],
+    "first_dxy_median_mm": null,
+    "first_above_cal_range": 0,
+    "later_empty_closes": 3,
+    "later_green_estimated": 0,
+    "later_green_in_view": 0,
+    "later_by_kind": {
+     "green already lifted": 3
+    },
+    "later_by_wrist_view": {
+     "red": 2,
+     "table only": 1
+    },
+    "later_close_times_s": [
+     33.5,
+     34.0,
+     49.0
+    ],
+    "episodes_with_two_green_estimates": 0,
+    "episodes_green_lifted_first_try": 2
+   },
+   "V2-R42": {
+    "model": "R42 50K",
+    "regrasp_training": false,
+    "episodes": 8,
+    "empty_closes": 25,
+    "first_empty_green_estimated": 5,
+    "first_dxy_mm": [
+     17.09,
+     16.97,
+     33.87,
+     18.69,
+     19.79
+    ],
+    "first_dxy_median_mm": 18.69,
+    "first_above_cal_range": 0,
+    "later_empty_closes": 17,
+    "later_green_estimated": 0,
+    "later_green_in_view": 1,
+    "later_by_kind": {
+     "green not in view": 13,
+     "green already lifted": 4
+    },
+    "later_by_wrist_view": {
+     "table only": 9,
+     "red": 3,
+     "blue": 2,
+     "blue+box": 1,
+     "box": 1,
+     "green+box": 1
+    },
+    "later_close_times_s": [
+     12.0,
+     19.0,
+     19.5,
+     32.5,
+     32.5,
+     32.5,
+     33.0,
+     33.5,
+     39.5,
+     45.0,
+     46.5,
+     47.5,
+     47.5,
+     48.0,
+     49.5,
+     53.0,
+     58.0
+    ],
+    "episodes_with_two_green_estimates": 0,
+    "episodes_green_lifted_first_try": 2
+   },
+   "V2-E2t2": {
+    "model": "E2t2 50K",
+    "regrasp_training": false,
+    "episodes": 7,
+    "empty_closes": 27,
+    "first_empty_green_estimated": 5,
+    "first_dxy_mm": [
+     23.33,
+     41.9,
+     23.31,
+     26.67,
+     23.33
+    ],
+    "first_dxy_median_mm": 23.33,
+    "first_above_cal_range": 0,
+    "later_empty_closes": 20,
+    "later_green_estimated": 0,
+    "later_green_in_view": 1,
+    "later_by_kind": {
+     "green not in view": 17,
+     "green already lifted": 3
+    },
+    "later_by_wrist_view": {
+     "blue": 7,
+     "table only": 7,
+     "box": 3,
+     "red": 1,
+     "blue+box": 1,
+     "green+box": 1
+    },
+    "later_close_times_s": [
+     12.5,
+     13.0,
+     18.5,
+     19.0,
+     19.0,
+     19.5,
+     25.0,
+     32.0,
+     32.5,
+     32.5,
+     32.5,
+     32.5,
+     33.0,
+     39.0,
+     39.5,
+     45.5,
+     46.0,
+     46.0,
+     46.5,
+     47.0
+    ],
+    "episodes_with_two_green_estimates": 0,
+    "episodes_green_lifted_first_try": 2
+   }
+  },
+  "context_all_episodes": {
+   "V1-R53": {
+    "episodes": 48,
+    "successes": 45,
+    "first_close_empty": 2,
+    "first_close_empty_episodes": [
+     "episode-02",
+     "episode-24"
+    ],
+    "first_close_empty_then_green_lifted": 0,
+    "recovered_episodes": [],
+    "recovered_and_succeeded": 0,
+    "failed": 3,
+    "failed_with_2plus_empty": 3
+   },
+   "V1-R64": {
+    "episodes": 48,
+    "successes": 46,
+    "first_close_empty": 0,
+    "first_close_empty_episodes": [],
+    "first_close_empty_then_green_lifted": 0,
+    "recovered_episodes": [],
+    "recovered_and_succeeded": 0,
+    "failed": 2,
+    "failed_with_2plus_empty": 2
+   },
+   "V2-R42": {
+    "episodes": 48,
+    "successes": 39,
+    "first_close_empty": 7,
+    "first_close_empty_episodes": [
+     "episode-01",
+     "episode-17",
+     "episode-25",
+     "episode-36",
+     "episode-41",
+     "episode-42",
+     "episode-45"
+    ],
+    "first_close_empty_then_green_lifted": 0,
+    "recovered_episodes": [],
+    "recovered_and_succeeded": 0,
+    "failed": 9,
+    "failed_with_2plus_empty": 8
+   },
+   "V2-E2t2": {
+    "episodes": 48,
+    "successes": 37,
+    "first_close_empty": 5,
+    "first_close_empty_episodes": [
+     "episode-06",
+     "episode-35",
+     "episode-38",
+     "episode-39",
+     "episode-47"
+    ],
+    "first_close_empty_then_green_lifted": 0,
+    "recovered_episodes": [],
+    "recovered_and_succeeded": 0,
+    "failed": 11,
+    "failed_with_2plus_empty": 7
+   }
+  }
+ }
+}

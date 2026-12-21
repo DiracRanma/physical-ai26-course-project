@@ -1,0 +1,524 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "store": "stores/2026-12-21_new-data-verify/r63-pilot30",
+      "spec": "object_pose",
+      "spec_path": "my_specs/object_pose.ttl",
+      "num_episodes": 2,
+      "errors": [],
+      "violations": [
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=0, j=0) x=[3.3, 3.32] y=[0.79, 0.81] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/0"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=0, j=1) x=[3.3, 3.32] y=[0.81, 0.83] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/3"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=0, j=2) x=[3.3, 3.32] y=[0.83, 0.85] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/6"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=1, j=0) x=[3.32, 3.34] y=[0.79, 0.81] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/1"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=1, j=1) x=[3.32, 3.34] y=[0.81, 0.83] has 2 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/4"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=1, j=2) x=[3.32, 3.34] y=[0.83, 0.85] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/7"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=2, j=0) x=[3.34, 3.36] y=[0.79, 0.81] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/2"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=2, j=1) x=[3.34, 3.36] y=[0.81, 0.83] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/5"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_block' cell (i=2, j=2) x=[3.34, 3.36] y=[0.83, 0.85] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/blue_grid/cell/8"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=0, j=0) x=[3.42, 3.44] y=[0.79, 0.81] has 2 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/0"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=0, j=1) x=[3.42, 3.44] y=[0.81, 0.83] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/3"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=0, j=2) x=[3.42, 3.44] y=[0.83, 0.85] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/6"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=1, j=0) x=[3.44, 3.46] y=[0.79, 0.81] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/1"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=1, j=1) x=[3.44, 3.46] y=[0.81, 0.83] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/4"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=1, j=2) x=[3.44, 3.46] y=[0.83, 0.85] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/7"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=2, j=0) x=[3.46, 3.48] y=[0.79, 0.81] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/2"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=2, j=1) x=[3.46, 3.48] y=[0.81, 0.83] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/5"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'green_block' cell (i=2, j=2) x=[3.46, 3.48] y=[0.83, 0.85] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/green_grid/cell/8"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=0, j=0) x=[3.36, 3.38] y=[0.69, 0.71] has 2 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/0"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=0, j=1) x=[3.36, 3.38] y=[0.71, 0.73] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/3"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=0, j=2) x=[3.36, 3.38] y=[0.73, 0.75] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/6"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=1, j=0) x=[3.38, 3.4] y=[0.69, 0.71] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/1"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=1, j=1) x=[3.38, 3.4] y=[0.71, 0.73] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/4"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=1, j=2) x=[3.38, 3.4] y=[0.73, 0.75] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/7"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=2, j=0) x=[3.4, 3.42] y=[0.69, 0.71] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/2"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=2, j=1) x=[3.4, 3.42] y=[0.71, 0.73] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/5"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'red_block' cell (i=2, j=2) x=[3.4, 3.42] y=[0.73, 0.75] has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/object_pose/red_grid/cell/8"
+          ],
+          "verifier": "object_pose"
+        }
+      ],
+      "warnings": [],
+      "axes": [
+        {
+          "axis": "object_pose",
+          "findings": [],
+          "coverage": [
+            {
+              "object_name": "blue_block",
+              "x_range": [
+                3.3,
+                3.36
+              ],
+              "y_range": [
+                0.79,
+                0.85
+              ],
+              "min_episodes_per_cell": 3,
+              "counts": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "object_name": "green_block",
+              "x_range": [
+                3.42,
+                3.48
+              ],
+              "y_range": [
+                0.79,
+                0.85
+              ],
+              "min_episodes_per_cell": 3,
+              "counts": [
+                [
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "object_name": "red_block",
+              "x_range": [
+                3.36,
+                3.42
+              ],
+              "y_range": [
+                0.69,
+                0.75
+              ],
+              "min_episodes_per_cell": 3,
+              "counts": [
+                [
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "passed": false
+    },
+    {
+      "store": "stores/2026-12-21_new-data-verify/r63-pilot30",
+      "spec": "image_augmentation",
+      "spec_path": "my_specs/image_augmentation.ttl",
+      "num_episodes": 2,
+      "errors": [],
+      "violations": [
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=0, j=0) intensity=[2500, 4333.33] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/0"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=1, j=0) intensity=[4333.33, 6166.67] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/1"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=2, j=0) intensity=[6166.67, 8000] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/2"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=0, j=1) intensity=[2500, 4333.33] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/3"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=1, j=1) intensity=[4333.33, 6166.67] temperature=[4166.67, 5333.33] K has 2 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/4"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=2, j=1) intensity=[6166.67, 8000] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/5"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=0, j=2) intensity=[2500, 4333.33] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/6"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=1, j=2) intensity=[4333.33, 6166.67] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/7"
+          ],
+          "verifier": "image_augmentation"
+        },
+        {
+          "severity": "Violation",
+          "message": "'rect_light' cell (i=2, j=2) intensity=[6166.67, 8000] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3",
+          "focus_nodes": [
+            "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/8"
+          ],
+          "verifier": "image_augmentation"
+        }
+      ],
+      "warnings": [],
+      "axes": [
+        {
+          "axis": "image_augmentation",
+          "findings": [
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=0, j=0) intensity=[2500, 4333.33] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/0"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=1, j=0) intensity=[4333.33, 6166.67] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/1"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=2, j=0) intensity=[6166.67, 8000] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/2"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=0, j=1) intensity=[2500, 4333.33] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/3"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=1, j=1) intensity=[4333.33, 6166.67] temperature=[4166.67, 5333.33] K has 2 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/4"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=2, j=1) intensity=[6166.67, 8000] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/5"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=0, j=2) intensity=[2500, 4333.33] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/6"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=1, j=2) intensity=[4333.33, 6166.67] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/7"
+              ],
+              "verifier": "image_augmentation"
+            },
+            {
+              "severity": "Violation",
+              "message": "'rect_light' cell (i=2, j=2) intensity=[6166.67, 8000] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3",
+              "focus_nodes": [
+                "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req/cell/8"
+              ],
+              "verifier": "image_augmentation"
+            }
+          ],
+          "coverage": [
+            {
+              "light": "rect_light",
+              "req": {
+                "iri": "http://taica.course/cp/data/r63-pilot30/spec/image_augmentation/rect_light_req",
+                "light": "rect_light",
+                "i0": 2500.0,
+                "i1": 8000.0,
+                "t0": 3000.0,
+                "t1": 6500.0,
+                "ni": 3,
+                "nt": 3,
+                "min_episodes": 3
+              },
+              "counts": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "comparisons": [],
+  "combined": []
+}

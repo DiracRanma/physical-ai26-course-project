@@ -1,0 +1,17 @@
+group,id,green_start_dx_mm,green_start_dy_mm,green_cell,light_cell,miss_dx_mm,miss_dy_mm,miss_dz_mm,miss_dxy_mm,note
+t2,trial/T2-00-high-x1-I2T1-m04,-4.0,22.7,x1y2,I2T1,41.1,-2.1,1.9,41.2,plan cloud A10K D05; dz_reached False
+t2,part1/T2-02-low-x0-I2T0-m14,-29.0,-22.9,x0y0,I2T0,-4.2,-27.0,5.2,27.3,plan cloud A50K D04; dz_reached False
+t2,part1/T2-06-high-x0-I0T0-m10,-25.8,16.5,x0y2,I0T0,12.3,-16.0,11.1,20.2,plan cloud A20K D06; dz_reached False
+t2,part1/T2-07-high-x2-I1T0-m19,15.2,21.7,x2y2,I1T0,3.5,-30.8,-8.7,31.0,plan ella A10K-te episode-06; dz_reached False
+t2,part1/T2-10-low-x1-I1T2-m20,0.5,-25.8,x1y0,I1T2,18.6,-19.4,4.9,26.9,plan ella A10K-te episode-08; dz_reached False
+t2,part1/T2-11-high-x1-I2T0-m00,6.6,14.7,x1y2,I2T0,31.9,-29.0,-15.1,43.2,plan cloud A10K D01; dz_reached False
+t2,part1/T2-12-mid-x0-I0T0-m02,-27.7,6.8,x0y1,I0T0,45.2,-17.4,-14.0,48.5,plan cloud A10K D03; dz_reached False
+t2,part1/T2-13-mid-x2-I2T1-m09,11.4,3.1,x2y1,I2T1,33.1,-29.4,-15.1,44.3,plan cloud A20K D05; dz_reached False
+t2,part1/T2-14-high-x2-I0T1-m15,17.0,27.7,x2y2,I0T1,36.5,-2.2,33.8,36.6,plan cloud A50K D05; dz_reached False
+t2,part1/T2-16-high-x0-I1T0-m03,-13.7,26.3,x0y2,I1T0,60.1,-8.4,-3.1,60.7,plan cloud A10K D04; dz_reached False
+t2,part1/T2-18-high-x1-I1T1-m05,5.2,13.8,x1y2,I1T1,30.7,-40.2,-13.2,50.6,plan cloud A20K D01; dz_reached False
+t2,part1/T2-19-high-x0-I0T1-m17,-26.5,26.2,x0y2,I0T1,12.4,-24.3,1.0,27.2,plan ella A10K-te episode-02; dz_reached False
+t2,part1/T2-20-mid-x2-I2T2-m12,23.0,-7.3,x2y1,I2T2,24.6,-9.6,16.1,26.4,plan cloud A50K D02; dz_reached False
+t2,part1/T2-24-mid-x0-I0T0-m13,-11.3,7.1,x0y1,I0T0,8.6,-19.6,0.9,21.4,plan cloud A50K D03; dz_reached False
+t2,part1/T2-25-mid-x1-I2T1-m19,5.7,7.3,x1y1,I2T1,1.8,-30.7,-8.2,30.7,plan ella A10K-te episode-06; dz_reached False
+t2,part1/T2-26-high-x2-I1T0-m11,25.9,27.0,x2y2,I1T0,14.8,-26.9,-13.3,30.7,plan cloud A50K D01; dz_reached False

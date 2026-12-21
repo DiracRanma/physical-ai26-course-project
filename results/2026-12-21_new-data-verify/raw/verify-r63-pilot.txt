@@ -1,0 +1,49 @@
+Store   : stores/2026-12-21_new-data-verify/r63-pilot
+Spec    : object_pose  (my_specs/object_pose.ttl)
+Episodes: 3
+
+[blue_block] x=3.300..3.360  y=0.790..0.850  covered 1/9 cells (>= 3 each)
+
+[green_block] x=3.420..3.480  y=0.790..0.850  covered 1/9 cells (>= 3 each)
+
+[red_block] x=3.360..3.420  y=0.690..0.750  covered 1/9 cells (>= 3 each)
+
+VIOLATION 'blue_block' cell (i=0, j=0) x=[3.3, 3.32] y=[0.79, 0.81] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/0]
+VIOLATION 'blue_block' cell (i=0, j=1) x=[3.3, 3.32] y=[0.81, 0.83] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/3]
+VIOLATION 'blue_block' cell (i=0, j=2) x=[3.3, 3.32] y=[0.83, 0.85] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/6]
+VIOLATION 'blue_block' cell (i=1, j=0) x=[3.32, 3.34] y=[0.79, 0.81] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/1]
+VIOLATION 'blue_block' cell (i=1, j=2) x=[3.32, 3.34] y=[0.83, 0.85] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/7]
+VIOLATION 'blue_block' cell (i=2, j=0) x=[3.34, 3.36] y=[0.79, 0.81] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/2]
+VIOLATION 'blue_block' cell (i=2, j=1) x=[3.34, 3.36] y=[0.81, 0.83] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/5]
+VIOLATION 'blue_block' cell (i=2, j=2) x=[3.34, 3.36] y=[0.83, 0.85] has 0 episode(s); needs at least 3  [spec/object_pose/blue_grid/cell/8]
+VIOLATION 'green_block' cell (i=0, j=1) x=[3.42, 3.44] y=[0.81, 0.83] has 0 episode(s); needs at least 3  [spec/object_pose/green_grid/cell/3]
+VIOLATION 'green_block' cell (i=0, j=2) x=[3.42, 3.44] y=[0.83, 0.85] has 0 episode(s); needs at least 3  [spec/object_pose/green_grid/cell/6]
+          ... and 14 more VIOLATION lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec NOT met
+
+================================================================================
+
+Store   : stores/2026-12-21_new-data-verify/r63-pilot
+Spec    : image_augmentation  (my_specs/image_augmentation.ttl)
+Episodes: 3
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 1/9 cells (>= 3 each)
+
+VIOLATION 'rect_light' cell (i=1, j=0) intensity=[4333.33, 6166.67] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/1]
+VIOLATION 'rect_light' cell (i=2, j=0) intensity=[6166.67, 8000] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/2]
+VIOLATION 'rect_light' cell (i=0, j=1) intensity=[2500, 4333.33] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/3]
+VIOLATION 'rect_light' cell (i=1, j=1) intensity=[4333.33, 6166.67] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/4]
+VIOLATION 'rect_light' cell (i=2, j=1) intensity=[6166.67, 8000] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/5]
+VIOLATION 'rect_light' cell (i=0, j=2) intensity=[2500, 4333.33] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/6]
+VIOLATION 'rect_light' cell (i=1, j=2) intensity=[4333.33, 6166.67] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/7]
+VIOLATION 'rect_light' cell (i=2, j=2) intensity=[6166.67, 8000] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 3  [spec/image_augmentation/rect_light_req/cell/8]
+
+RESULT: coverage spec NOT met
+
+Findings written to stores/2026-12-21_new-data-verify/r63-pilot/findings/
+Figures written to stores/2026-12-21_new-data-verify/r63-pilot/figures/ (4):
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/object_pose__blue_block.png
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/object_pose__green_block.png
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/object_pose__red_block.png
+  stores/2026-12-21_new-data-verify/r63-pilot/figures/image_augmentation__rect_light.png
