@@ -1,0 +1,244 @@
+green_cell,green_angle_bin,light_cell,episodes
+x0y0,negative,i0c0,0
+x0y0,negative,i0c1,1
+x0y0,negative,i0c2,2
+x0y0,negative,i1c0,0
+x0y0,negative,i1c1,0
+x0y0,negative,i1c2,0
+x0y0,negative,i2c0,0
+x0y0,negative,i2c1,0
+x0y0,negative,i2c2,0
+x0y0,near 0,i0c0,1
+x0y0,near 0,i0c1,0
+x0y0,near 0,i0c2,0
+x0y0,near 0,i1c0,0
+x0y0,near 0,i1c1,0
+x0y0,near 0,i1c2,0
+x0y0,near 0,i2c0,0
+x0y0,near 0,i2c1,0
+x0y0,near 0,i2c2,0
+x0y0,positive,i0c0,2
+x0y0,positive,i0c1,2
+x0y0,positive,i0c2,1
+x0y0,positive,i1c0,0
+x0y0,positive,i1c1,0
+x0y0,positive,i1c2,0
+x0y0,positive,i2c0,0
+x0y0,positive,i2c1,0
+x0y0,positive,i2c2,0
+x1y0,negative,i0c0,0
+x1y0,negative,i0c1,0
+x1y0,negative,i0c2,0
+x1y0,negative,i1c0,0
+x1y0,negative,i1c1,0
+x1y0,negative,i1c2,0
+x1y0,negative,i2c0,0
+x1y0,negative,i2c1,1
+x1y0,negative,i2c2,1
+x1y0,near 0,i0c0,0
+x1y0,near 0,i0c1,0
+x1y0,near 0,i0c2,0
+x1y0,near 0,i1c0,0
+x1y0,near 0,i1c1,0
+x1y0,near 0,i1c2,0
+x1y0,near 0,i2c0,1
+x1y0,near 0,i2c1,1
+x1y0,near 0,i2c2,1
+x1y0,positive,i0c0,0
+x1y0,positive,i0c1,0
+x1y0,positive,i0c2,0
+x1y0,positive,i1c0,0
+x1y0,positive,i1c1,0
+x1y0,positive,i1c2,0
+x1y0,positive,i2c0,1
+x1y0,positive,i2c1,0
+x1y0,positive,i2c2,0
+x2y0,negative,i0c0,0
+x2y0,negative,i0c1,0
+x2y0,negative,i0c2,0
+x2y0,negative,i1c0,1
+x2y0,negative,i1c1,1
+x2y0,negative,i1c2,0
+x2y0,negative,i2c0,0
+x2y0,negative,i2c1,0
+x2y0,negative,i2c2,0
+x2y0,near 0,i0c0,0
+x2y0,near 0,i0c1,0
+x2y0,near 0,i0c2,0
+x2y0,near 0,i1c0,1
+x2y0,near 0,i1c1,1
+x2y0,near 0,i1c2,2
+x2y0,near 0,i2c0,0
+x2y0,near 0,i2c1,0
+x2y0,near 0,i2c2,0
+x2y0,positive,i0c0,0
+x2y0,positive,i0c1,0
+x2y0,positive,i0c2,0
+x2y0,positive,i1c0,1
+x2y0,positive,i1c1,1
+x2y0,positive,i1c2,1
+x2y0,positive,i2c0,0
+x2y0,positive,i2c1,0
+x2y0,positive,i2c2,0
+x0y1,negative,i0c0,0
+x0y1,negative,i0c1,0
+x0y1,negative,i0c2,0
+x0y1,negative,i1c0,0
+x0y1,negative,i1c1,0
+x0y1,negative,i1c2,0
+x0y1,negative,i2c0,1
+x0y1,negative,i2c1,1
+x0y1,negative,i2c2,1
+x0y1,near 0,i0c0,0
+x0y1,near 0,i0c1,0
+x0y1,near 0,i0c2,0
+x0y1,near 0,i1c0,0
+x0y1,near 0,i1c1,0
+x0y1,near 0,i1c2,0
+x0y1,near 0,i2c0,1
+x0y1,near 0,i2c1,1
+x0y1,near 0,i2c2,1
+x0y1,positive,i0c0,0
+x0y1,positive,i0c1,0
+x0y1,positive,i0c2,0
+x0y1,positive,i1c0,0
+x0y1,positive,i1c1,0
+x0y1,positive,i1c2,0
+x0y1,positive,i2c0,1
+x0y1,positive,i2c1,1
+x0y1,positive,i2c2,1
+x1y1,negative,i0c0,0
+x1y1,negative,i0c1,0
+x1y1,negative,i0c2,0
+x1y1,negative,i1c0,1
+x1y1,negative,i1c1,1
+x1y1,negative,i1c2,1
+x1y1,negative,i2c0,0
+x1y1,negative,i2c1,0
+x1y1,negative,i2c2,0
+x1y1,near 0,i0c0,0
+x1y1,near 0,i0c1,0
+x1y1,near 0,i0c2,0
+x1y1,near 0,i1c0,1
+x1y1,near 0,i1c1,2
+x1y1,near 0,i1c2,1
+x1y1,near 0,i2c0,0
+x1y1,near 0,i2c1,0
+x1y1,near 0,i2c2,0
+x1y1,positive,i0c0,0
+x1y1,positive,i0c1,0
+x1y1,positive,i0c2,0
+x1y1,positive,i1c0,1
+x1y1,positive,i1c1,0
+x1y1,positive,i1c2,1
+x1y1,positive,i2c0,0
+x1y1,positive,i2c1,0
+x1y1,positive,i2c2,0
+x2y1,negative,i0c0,2
+x2y1,negative,i0c1,2
+x2y1,negative,i0c2,0
+x2y1,negative,i1c0,0
+x2y1,negative,i1c1,0
+x2y1,negative,i1c2,0
+x2y1,negative,i2c0,0
+x2y1,negative,i2c1,0
+x2y1,negative,i2c2,0
+x2y1,near 0,i0c0,0
+x2y1,near 0,i0c1,0
+x2y1,near 0,i0c2,2
+x2y1,near 0,i1c0,0
+x2y1,near 0,i1c1,0
+x2y1,near 0,i1c2,0
+x2y1,near 0,i2c0,0
+x2y1,near 0,i2c1,0
+x2y1,near 0,i2c2,0
+x2y1,positive,i0c0,0
+x2y1,positive,i0c1,0
+x2y1,positive,i0c2,0
+x2y1,positive,i1c0,0
+x2y1,positive,i1c1,0
+x2y1,positive,i1c2,0
+x2y1,positive,i2c0,0
+x2y1,positive,i2c1,0
+x2y1,positive,i2c2,0
+x0y2,negative,i0c0,0
+x0y2,negative,i0c1,0
+x0y2,negative,i0c2,0
+x0y2,negative,i1c0,1
+x0y2,negative,i1c1,1
+x0y2,negative,i1c2,1
+x0y2,negative,i2c0,0
+x0y2,negative,i2c1,0
+x0y2,negative,i2c2,0
+x0y2,near 0,i0c0,0
+x0y2,near 0,i0c1,0
+x0y2,near 0,i0c2,0
+x0y2,near 0,i1c0,0
+x0y2,near 0,i1c1,0
+x0y2,near 0,i1c2,0
+x0y2,near 0,i2c0,0
+x0y2,near 0,i2c1,0
+x0y2,near 0,i2c2,0
+x0y2,positive,i0c0,0
+x0y2,positive,i0c1,0
+x0y2,positive,i0c2,0
+x0y2,positive,i1c0,1
+x0y2,positive,i1c1,1
+x0y2,positive,i1c2,1
+x0y2,positive,i2c0,0
+x0y2,positive,i2c1,0
+x0y2,positive,i2c2,0
+x1y2,negative,i0c0,2
+x1y2,negative,i0c1,1
+x1y2,negative,i0c2,1
+x1y2,negative,i1c0,0
+x1y2,negative,i1c1,0
+x1y2,negative,i1c2,0
+x1y2,negative,i2c0,0
+x1y2,negative,i2c1,0
+x1y2,negative,i2c2,0
+x1y2,near 0,i0c0,0
+x1y2,near 0,i0c1,1
+x1y2,near 0,i0c2,0
+x1y2,near 0,i1c0,0
+x1y2,near 0,i1c1,0
+x1y2,near 0,i1c2,0
+x1y2,near 0,i2c0,0
+x1y2,near 0,i2c1,0
+x1y2,near 0,i2c2,0
+x1y2,positive,i0c0,1
+x1y2,positive,i0c1,1
+x1y2,positive,i0c2,2
+x1y2,positive,i1c0,0
+x1y2,positive,i1c1,0
+x1y2,positive,i1c2,0
+x1y2,positive,i2c0,0
+x1y2,positive,i2c1,0
+x1y2,positive,i2c2,0
+x2y2,negative,i0c0,0
+x2y2,negative,i0c1,0
+x2y2,negative,i0c2,0
+x2y2,negative,i1c0,0
+x2y2,negative,i1c1,0
+x2y2,negative,i1c2,0
+x2y2,negative,i2c0,1
+x2y2,negative,i2c1,1
+x2y2,negative,i2c2,0
+x2y2,near 0,i0c0,0
+x2y2,near 0,i0c1,0
+x2y2,near 0,i0c2,0
+x2y2,near 0,i1c0,0
+x2y2,near 0,i1c1,0
+x2y2,near 0,i1c2,0
+x2y2,near 0,i2c0,2
+x2y2,near 0,i2c1,1
+x2y2,near 0,i2c2,0
+x2y2,positive,i0c0,0
+x2y2,positive,i0c1,0
+x2y2,positive,i0c2,0
+x2y2,positive,i1c0,0
+x2y2,positive,i1c1,0
+x2y2,positive,i1c2,0
+x2y2,positive,i2c0,0
+x2y2,positive,i2c1,1
+x2y2,positive,i2c2,3

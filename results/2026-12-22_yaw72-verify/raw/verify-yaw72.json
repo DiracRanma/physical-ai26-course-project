@@ -1,0 +1,161 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "store": "stores/2026-12-22_yaw72-verify/yaw72",
+      "spec": "object_pose",
+      "spec_path": "my_specs/object_pose.ttl",
+      "num_episodes": 72,
+      "errors": [],
+      "violations": [],
+      "warnings": [],
+      "axes": [
+        {
+          "axis": "object_pose",
+          "findings": [],
+          "coverage": [
+            {
+              "object_name": "blue_block",
+              "x_range": [
+                3.3,
+                3.36
+              ],
+              "y_range": [
+                0.79,
+                0.85
+              ],
+              "min_episodes_per_cell": 3,
+              "counts": [
+                [
+                  7,
+                  8,
+                  6
+                ],
+                [
+                  9,
+                  6,
+                  12
+                ],
+                [
+                  9,
+                  9,
+                  6
+                ]
+              ]
+            },
+            {
+              "object_name": "green_block",
+              "x_range": [
+                3.42,
+                3.48
+              ],
+              "y_range": [
+                0.79,
+                0.85
+              ],
+              "min_episodes_per_cell": 3,
+              "counts": [
+                [
+                  9,
+                  6,
+                  9
+                ],
+                [
+                  9,
+                  9,
+                  6
+                ],
+                [
+                  6,
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "object_name": "red_block",
+              "x_range": [
+                3.36,
+                3.42
+              ],
+              "y_range": [
+                0.69,
+                0.75
+              ],
+              "min_episodes_per_cell": 3,
+              "counts": [
+                [
+                  9,
+                  9,
+                  6
+                ],
+                [
+                  6,
+                  9,
+                  9
+                ],
+                [
+                  9,
+                  6,
+                  9
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "store": "stores/2026-12-22_yaw72-verify/yaw72",
+      "spec": "image_augmentation",
+      "spec_path": "my_specs/image_augmentation.ttl",
+      "num_episodes": 72,
+      "errors": [],
+      "violations": [],
+      "warnings": [],
+      "axes": [
+        {
+          "axis": "image_augmentation",
+          "findings": [],
+          "coverage": [
+            {
+              "light": "rect_light",
+              "req": {
+                "iri": "http://taica.course/cp/data/yaw72/spec/image_augmentation/rect_light_req",
+                "light": "rect_light",
+                "i0": 2500.0,
+                "i1": 8000.0,
+                "t0": 3000.0,
+                "t1": 6500.0,
+                "ni": 3,
+                "nt": 3,
+                "min_episodes": 3
+              },
+              "counts": [
+                [
+                  8,
+                  8,
+                  8
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "comparisons": [],
+  "combined": []
+}
