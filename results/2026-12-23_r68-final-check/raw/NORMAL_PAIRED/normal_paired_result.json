@@ -1,0 +1,117 @@
+{
+ "synthetic": false,
+ "rules": {
+  "labels": "exact McNemar p < 0.05: improved / worse; |b - c| >= 3 with p >= 0.05: directionally better / worse (not significant); otherwise no measurable effect",
+  "min_pairs": 40,
+  "submission": "NORMAL_PAIRED: R68 is submitted unless its decision against R64-FT5K is 'worse' or 'directionally worse (not significant)'. Any other outcome, including 'no decision' (fewer than 40 valid pairs), submits R68."
+ },
+ "starts_inconsistent": [],
+ "runs": {
+  "R64-FT5K": {
+   "successes": 46,
+   "episodes": 48,
+   "wilson": [
+    0.8602434412954456,
+    0.9884981065106133
+   ],
+   "sustained_lift": {
+    "green": 47,
+    "blue": 46,
+    "red": 46
+   },
+   "traces": 48,
+   "first_close_lift": 47,
+   "first_close_stable": 47,
+   "any_brief_empty_reclose": 0,
+   "first_close_empty": 1,
+   "first_close_outcomes": {
+    "lift:green": 47,
+    "empty": 1
+   }
+  },
+  "R68": {
+   "successes": 44,
+   "episodes": 48,
+   "wilson": [
+    0.8044669820963272,
+    0.9671162431819081
+   ],
+   "sustained_lift": {
+    "green": 47,
+    "blue": 45,
+    "red": 46
+   },
+   "traces": 48,
+   "first_close_lift": 47,
+   "first_close_stable": 47,
+   "any_brief_empty_reclose": 0,
+   "first_close_empty": 1,
+   "first_close_outcomes": {
+    "lift:green": 47,
+    "empty": 1
+   }
+  }
+ },
+ "primary": {
+  "new": "R68",
+  "control": "R64-FT5K",
+  "paired": 48,
+  "instruction_mismatch_excluded": 0,
+  "unpaired_new_rows": [],
+  "unpaired_control_rows": [],
+  "first_empty": null,
+  "green_stable": null,
+  "success": {
+   "both": 44,
+   "only_new_b": 0,
+   "only_control_c": 2,
+   "neither": 2,
+   "b_minus_c": -2,
+   "mcnemar_p": 0.5,
+   "new_paired": 44,
+   "control_paired": 46,
+   "control_failures_paired": 2,
+   "new_failures_paired": 4
+  },
+  "decision": {
+   "decision": "no measurable effect",
+   "b": 0,
+   "c": 2,
+   "b_minus_c": -2,
+   "mcnemar_p": 0.5,
+   "rule": "exact McNemar p < 0.05: improved / worse; |b - c| >= 3 with p >= 0.05: directionally better / worse (not significant); otherwise no measurable effect; at least 40 pairs",
+   "ceiling_note": "the control failed on only 2 of the 48 pairs; 'improved' (p < 0.05) needs at least 6 pairs where only the new run succeeds; 'directionally better' needs at least 3"
+  }
+ },
+ "submission": {
+  "rule": "NORMAL_PAIRED: R68 is submitted unless its decision against R64-FT5K is 'worse' or 'directionally worse (not significant)'. Any other outcome, including 'no decision' (fewer than 40 valid pairs), submits R68.",
+  "decision": "no measurable effect",
+  "submit": "R68"
+ },
+ "trace_paired": {
+  "first_close_stable": {
+   "pairs": 48,
+   "both": 47,
+   "only_new": 0,
+   "only_control": 0,
+   "neither": 1,
+   "mcnemar_p": 1.0
+  },
+  "any_brief_empty_reclose": {
+   "pairs": 48,
+   "both": 0,
+   "only_new": 0,
+   "only_control": 0,
+   "neither": 48,
+   "mcnemar_p": 1.0
+  },
+  "first_empty_then_reclose": {
+   "pairs": 48,
+   "both": 0,
+   "only_new": 0,
+   "only_control": 1,
+   "neither": 47,
+   "mcnemar_p": 1.0
+  }
+ }
+}

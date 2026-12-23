@@ -1,0 +1,304 @@
+{
+ "synthetic": false,
+ "rules": {
+  "labels": "exact McNemar p < 0.05: improved / worse; |b - c| >= 3 with p >= 0.05: directionally better / worse (not significant); otherwise no measurable effect",
+  "min_pairs": 40,
+  "sustained_lift": "z > 0.02 m above its height at 1.0 s for >= 1.0 s",
+  "pushed": "green moved >= 2.0 mm or turned >= 1.0 deg between 1.0 s and the first close command",
+  "slope": "OLS of the jaw yaw (relative to the expert constant) at the first close on green vs green's yaw at 1.0 s; 95% percentile bootstrap over groups, 10000 resamples, seed 20261223"
+ },
+ "starts_inconsistent_by_pair": {
+  "R64-FT5K | R68": []
+ },
+ "mirror": {
+  "R64-FT5K": {
+   "consistent": 24,
+   "inconsistent": [],
+   "incomplete": []
+  },
+  "R68": {
+   "consistent": 24,
+   "inconsistent": [],
+   "incomplete": []
+  }
+ },
+ "runs": {
+  "R64-FT5K": {
+   "run": "R64-FT5K",
+   "successes": 22,
+   "episodes": 48,
+   "rate": 0.4583333333333333,
+   "wilson_lo": 0.32575242292867446,
+   "wilson_hi": 0.5970892545435019,
+   "diag_episodes": 0,
+   "eval_sha256": "8ce5702057ec6a11a2e9b3b75eb3f6a73ab83b37e24056c8bd9a75dc7fff1035",
+   "seed": null,
+   "num_envs": 4,
+   "episode_length_s": 60.0,
+   "by_sign": {
+    "+": [
+     3,
+     24
+    ],
+    "-": [
+     19,
+     24
+    ]
+   },
+   "sustained_lift": {
+    "green": 28,
+    "blue": 26,
+    "red": 23
+   },
+   "first_close_on_green": 48,
+   "green_first_grasp_stable": 23,
+   "traces": 48
+  },
+  "R68": {
+   "run": "R68",
+   "successes": 18,
+   "episodes": 48,
+   "rate": 0.375,
+   "wilson_lo": 0.25215266760868205,
+   "wilson_hi": 0.5163723648078473,
+   "diag_episodes": 0,
+   "eval_sha256": "8ce5702057ec6a11a2e9b3b75eb3f6a73ab83b37e24056c8bd9a75dc7fff1035",
+   "seed": null,
+   "num_envs": 4,
+   "episode_length_s": 60.0,
+   "by_sign": {
+    "+": [
+     3,
+     24
+    ],
+    "-": [
+     15,
+     24
+    ]
+   },
+   "sustained_lift": {
+    "green": 25,
+    "blue": 21,
+    "red": 19
+   },
+   "first_close_on_green": 48,
+   "green_first_grasp_stable": 21,
+   "traces": 48
+  }
+ },
+ "comparisons": {
+  "R68 vs R64-FT5K": {
+   "new": "R68",
+   "control": "R64-FT5K",
+   "paired": 48,
+   "instruction_mismatch_excluded": 0,
+   "unpaired_new_rows": [],
+   "unpaired_control_rows": [],
+   "first_empty": null,
+   "green_stable": null,
+   "success": {
+    "both": 14,
+    "only_new_b": 4,
+    "only_control_c": 8,
+    "neither": 22,
+    "b_minus_c": -4,
+    "mcnemar_p": 0.3876953125,
+    "new_paired": 18,
+    "control_paired": 22,
+    "control_failures_paired": 26,
+    "new_failures_paired": 30
+   },
+   "decision": {
+    "decision": "directionally worse (not significant)",
+    "b": 4,
+    "c": 8,
+    "b_minus_c": -4,
+    "mcnemar_p": 0.3876953125,
+    "rule": "exact McNemar p < 0.05: improved / worse; |b - c| >= 3 with p >= 0.05: directionally better / worse (not significant); otherwise no measurable effect; at least 40 pairs",
+    "ceiling_note": null
+   },
+   "role": "primary",
+   "by_sign": {
+    "green +15\u2026+25": {
+     "pairs": 24,
+     "both": 2,
+     "only_new_b": 1,
+     "only_control_c": 1,
+     "neither": 20,
+     "mcnemar_p": 1.0,
+     "label": "no measurable effect"
+    },
+    "green \u221225\u2026\u221215": {
+     "pairs": 24,
+     "both": 12,
+     "only_new_b": 3,
+     "only_control_c": 7,
+     "neither": 2,
+     "mcnemar_p": 0.34375,
+     "label": "directionally worse (not significant)"
+    }
+   },
+   "negative_regression": true,
+   "green_first_grasp_stable": {
+    "all": {
+     "pairs": 48,
+     "both": 19,
+     "only_new_b": 2,
+     "only_control_c": 4,
+     "neither": 23,
+     "mcnemar_p": 0.6875,
+     "label": "no measurable effect"
+    },
+    "green +": {
+     "pairs": 24,
+     "both": 3,
+     "only_new_b": 1,
+     "only_control_c": 1,
+     "neither": 19,
+     "mcnemar_p": 1.0,
+     "label": "no measurable effect"
+    },
+    "green \u2212": {
+     "pairs": 24,
+     "both": 16,
+     "only_new_b": 1,
+     "only_control_c": 3,
+     "neither": 4,
+     "mcnemar_p": 0.625,
+     "label": "no measurable effect"
+    }
+   }
+  }
+ },
+ "slopes": {
+  "R64-FT5K": {
+   "n": 48,
+   "slope": 0.2475550408482386,
+   "ci95": [
+    0.1923647100142523,
+    0.3156489483595411
+   ],
+   "slope_plus": 0.17194079967662637,
+   "slope_minus": -1.340068160194874
+  },
+  "R68": {
+   "n": 48,
+   "slope": 0.2960619680252393,
+   "ci95": [
+    0.2351569495886327,
+    0.3703636930027915
+   ],
+   "slope_plus": 0.18361942444804827,
+   "slope_minus": -1.4487007891866264
+  },
+  "R68 - R64-FT5K": {
+   "difference": 0.048506927177000725,
+   "ci95": [
+    0.03550084806985229,
+    0.06330706714059313
+   ]
+  }
+ },
+ "first_close": {
+  "R64-FT5K + success": {
+   "n": 3,
+   "dx_mm": 0.30694194959712817,
+   "dy_mm": 0.7419542186108963,
+   "dz_mm": -9.914158344268786,
+   "dyaw_deg": -18.47458516535349,
+   "dxy_mm": 3.568691845428139,
+   "pushed": 3,
+   "green_first_grasp_stable": 3
+  },
+  "R64-FT5K + failure": {
+   "n": 21,
+   "dx_mm": 4.188459777754172,
+   "dy_mm": -6.754496379789754,
+   "dz_mm": -9.599714040756213,
+   "dyaw_deg": -14.37135697970885,
+   "dxy_mm": 7.886713423458209,
+   "pushed": 18,
+   "green_first_grasp_stable": 1
+  },
+  "R64-FT5K \u2212 success": {
+   "n": 19,
+   "dx_mm": 1.7147116161218001,
+   "dy_mm": 3.743312906078544,
+   "dz_mm": -8.338509559631335,
+   "dyaw_deg": 15.638584274160507,
+   "dxy_mm": 6.7657053964639395,
+   "pushed": 4,
+   "green_first_grasp_stable": 16
+  },
+  "R64-FT5K \u2212 failure": {
+   "n": 5,
+   "dx_mm": 6.832125234613962,
+   "dy_mm": 0.8639691623629764,
+   "dz_mm": -8.68293499946593,
+   "dyaw_deg": 15.965154726256998,
+   "dxy_mm": 8.922677804412023,
+   "pushed": 1,
+   "green_first_grasp_stable": 3
+  },
+  "R64-FT5K not on green": {},
+  "R68 + success": {
+   "n": 3,
+   "dx_mm": -0.3948300658560555,
+   "dy_mm": -5.53641630550139,
+   "dz_mm": -9.100018501281726,
+   "dyaw_deg": -16.316673460146205,
+   "dxy_mm": 5.750834134572757,
+   "pushed": 2,
+   "green_first_grasp_stable": 3
+  },
+  "R68 + failure": {
+   "n": 21,
+   "dx_mm": 4.107843588184057,
+   "dy_mm": -6.670329672665454,
+   "dz_mm": -10.257481098175036,
+   "dyaw_deg": -14.52044250010593,
+   "dxy_mm": 8.75339037798956,
+   "pushed": 17,
+   "green_first_grasp_stable": 1
+  },
+  "R68 \u2212 success": {
+   "n": 15,
+   "dx_mm": 0.42008175208252396,
+   "dy_mm": 4.704953535130896,
+   "dz_mm": -8.373020648956286,
+   "dyaw_deg": 15.23889573219924,
+   "dxy_mm": 7.121287676497098,
+   "pushed": 2,
+   "green_first_grasp_stable": 14
+  },
+  "R68 \u2212 failure": {
+   "n": 9,
+   "dx_mm": 5.848194049397293,
+   "dy_mm": -2.7550379756632326,
+   "dz_mm": -8.96859025955199,
+   "dyaw_deg": 12.379331201879182,
+   "dxy_mm": 8.828949943573297,
+   "pushed": 5,
+   "green_first_grasp_stable": 3
+  },
+  "R68 not on green": {}
+ },
+ "sign_within_model": {
+  "R64-FT5K": {
+   "groups": 24,
+   "both": 1,
+   "only_plus": 2,
+   "only_minus": 18,
+   "neither": 3,
+   "mcnemar_p": 0.0004024505615234375
+  },
+  "R68": {
+   "groups": 24,
+   "both": 2,
+   "only_plus": 1,
+   "only_minus": 13,
+   "neither": 8,
+   "mcnemar_p": 0.0018310546875
+  }
+ }
+}

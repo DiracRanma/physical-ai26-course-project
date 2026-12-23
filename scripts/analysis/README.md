@@ -29,6 +29,7 @@ Analysis code for data verification and diagnosis. The code stays here; outputs 
 | `yaw25_verify.py` | the same checks for the ds8/ds12 bounded-yaw demos; measures green/red yaw and position from the grasp (FK calibrated on the 72 demos) | [`16 yaw25-verify`](../../results/2026-12-22_yaw25-verify/) | the private ds8/ds12 datasets → `summary.json` (committed), per-episode files and `train_scenes.json` (not committed) |
 | `yaw_official192.py` | scratch-182 official seed-42 runs, train72 yaw coverage, overlap of the angle test sets | [`17 yaw-official192`](../../results/2026-12-22_yaw-official192/) | Cloud's angle-data package → `official192_runs.csv`, `summary.json` (committed), per-scene CSVs (not committed) |
 | `yaw25_eval_tables.py` | tables and the green-yaw figure of the ±25° evaluation | [`18 yaw25-eval`](../../results/2026-12-23_yaw25-eval/) | `yaw25_result.json` → `runs.csv`, `comparisons.csv`, `green_yaw_bins.csv`, `figures/green-yaw-bins.png` |
+| `r68_final_check.py` | overlap of the NORMAL_PAIRED and YAW25_HARD scenes with R64's and R68's training data (three yaw variants) and the primary comparison without the near duplicates | [`19 r68-final-check`](../../results/2026-12-23_r68-final-check/) | the private training datasets and R68's clips, the merged rollout JSONLs → per-scene overlap files (not committed), a summary of counts |
 
 `03 failure-taxonomy` has no script here; the command that made its contact sheets is TBD.
 
