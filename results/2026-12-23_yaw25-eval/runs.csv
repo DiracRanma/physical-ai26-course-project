@@ -1,0 +1,4 @@
+model,successes,episodes,rate,wilson95_lo,wilson95_hi,green_sustained_lift,blue_sustained_lift,red_sustained_lift,first_without_lift_green,first_without_lift_blue,first_without_lift_red
+R64-FT5K,39,48,0.8125,0.6806,0.8981,42,42,39,6,0,3
+R65,36,48,0.75,0.6122,0.8508,38,37,36,10,1,1
+R66,40,48,0.8333,0.7042,0.913,43,40,41,5,3,0

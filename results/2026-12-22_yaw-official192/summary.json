@@ -1,0 +1,307 @@
+{
+ "_note": "Public copy: per-record entries of Cloud's runs and of private datasets were removed on 2026-12-23; the aggregate numbers are unchanged.",
+ "fisher_70k_vs_100k": {
+  "table": [
+   [
+    9,
+    39
+   ],
+   [
+    24,
+    24
+   ]
+  ],
+  "p_two_sided": 0.002363950148918939
+ },
+ "pairing": {
+  "SCRATCH-10K vs V1-R53": {
+   "paired": 4,
+   "b": 0,
+   "c": 3,
+   "mcnemar_p": 0.25,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "SCRATCH-10K vs V1-R64": {
+   "paired": 4,
+   "b": 0,
+   "c": 4,
+   "mcnemar_p": 0.125,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "SCRATCH-50K vs V1-R53": {
+   "paired": 4,
+   "b": 0,
+   "c": 3,
+   "mcnemar_p": 0.25,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "SCRATCH-50K vs V1-R64": {
+   "paired": 4,
+   "b": 0,
+   "c": 4,
+   "mcnemar_p": 0.125,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "SCRATCH-70K vs V1-R53": {
+   "paired": 4,
+   "b": 0,
+   "c": 2,
+   "mcnemar_p": 0.5,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "SCRATCH-70K vs V1-R64": {
+   "paired": 4,
+   "b": 0,
+   "c": 3,
+   "mcnemar_p": 0.25,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "SCRATCH-100K vs V1-R53": {
+   "paired": 4,
+   "b": 0,
+   "c": 2,
+   "mcnemar_p": 0.5,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "SCRATCH-100K vs V1-R64": {
+   "paired": 4,
+   "b": 0,
+   "c": 3,
+   "mcnemar_p": 0.25,
+   "decision": "no decision: 4 pairs (< 24)",
+   "paired_rows_new": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "runs": [
+  {
+   "run": "SCRATCH-10K",
+   "successes": 0,
+   "episodes": 48,
+   "rate": 0.0,
+   "wilson_lo": 6.938893903907228e-18,
+   "wilson_hi": 0.07410012966611748,
+   "eval_sha256_official": true,
+   "seed": 42,
+   "num_envs": 4,
+   "episode_length_s": 60.0
+  },
+  {
+   "run": "SCRATCH-50K",
+   "successes": 1,
+   "episodes": 48,
+   "rate": 0.020833333333333332,
+   "wilson_lo": 0.003687110977510649,
+   "wilson_hi": 0.10899217995251861,
+   "eval_sha256_official": true,
+   "seed": 42,
+   "num_envs": 4,
+   "episode_length_s": 60.0
+  },
+  {
+   "run": "SCRATCH-70K",
+   "successes": 9,
+   "episodes": 48,
+   "rate": 0.1875,
+   "wilson_lo": 0.10191390954847647,
+   "wilson_hi": 0.31939867149284695,
+   "eval_sha256_official": true,
+   "seed": 42,
+   "num_envs": 4,
+   "episode_length_s": 60.0
+  },
+  {
+   "run": "SCRATCH-100K",
+   "successes": 24,
+   "episodes": 48,
+   "rate": 0.5,
+   "wilson_lo": 0.36389330502679385,
+   "wilson_hi": 0.6361066949732062,
+   "eval_sha256_official": true,
+   "seed": 42,
+   "num_envs": 4,
+   "episode_length_s": 60.0
+  },
+  {
+   "run": "V1-R53",
+   "successes": 45,
+   "episodes": 48,
+   "rate": 0.9375,
+   "wilson_lo": 0.8316456194505365,
+   "wilson_hi": 0.9785167670916107,
+   "eval_sha256_official": true,
+   "seed": 42,
+   "num_envs": 4,
+   "episode_length_s": 60.0
+  },
+  {
+   "run": "V1-R64",
+   "successes": 46,
+   "episodes": 48,
+   "rate": 0.9583333333333334,
+   "wilson_lo": 0.8602434412954456,
+   "wilson_hi": 0.9884981065106133,
+   "eval_sha256_official": true,
+   "seed": 42,
+   "num_envs": 4,
+   "episode_length_s": 60.0
+  }
+ ],
+ "stress12_header": {
+  "eval_sha256": "689ab540ce97c073492f8110abcf3800edb99968da08bca75396e6e5bd00d065",
+  "official_eval_sha256": "e14a0997c2c786ecbf1511824ad2f3ed17d164f7793d1e38441e28088ddb0813",
+  "seed": 42,
+  "num_envs": 2,
+  "task": "Stress-ToyBlocksCollection-AllYaw360-v0",
+  "max_abs_yaw_vs_logged_deg": 8.693768336343055e-07
+ },
+ "train72_export_field_vs_measured_max_deg": {
+  "green_block": 0.0014494841118448676,
+  "blue_block": 0.008069249947425305,
+  "red_block": 0.0033659607036611305
+ },
+ "coverage": {
+  "green_block": {
+   "period_deg": 180.0,
+   "bin_deg": 15.0,
+   "bins": [
+    "[-90,-75)",
+    "[-75,-60)",
+    "[-60,-45)",
+    "[-45,-30)",
+    "[-30,-15)",
+    "[-15,0)",
+    "[0,15)",
+    "[15,30)",
+    "[30,45)",
+    "[45,60)",
+    "[60,75)",
+    "[75,90)"
+   ],
+   "counts": [
+    5,
+    6,
+    7,
+    8,
+    8,
+    2,
+    7,
+    4,
+    7,
+    4,
+    8,
+    6
+   ],
+   "empty_bins": 0,
+   "min_count": 2,
+   "max_count": 8,
+   "largest_gap_deg": 14.049978784427708
+  },
+  "red_block": {
+   "period_deg": 120.0,
+   "bin_deg": 15.0,
+   "bins": [
+    "[-60,-45)",
+    "[-45,-30)",
+    "[-30,-15)",
+    "[-15,0)",
+    "[0,15)",
+    "[15,30)",
+    "[30,45)",
+    "[45,60)"
+   ],
+   "counts": [
+    7,
+    10,
+    10,
+    9,
+    10,
+    9,
+    7,
+    10
+   ],
+   "empty_bins": 0,
+   "min_count": 7,
+   "max_count": 10,
+   "largest_gap_deg": 11.581041870924452
+  }
+ },
+ "ho_sector_consistent": true,
+ "cloud_xy_screen_reproduced": true,
+ "overlap": {
+  "stress12_vs_train72": {
+   "min_D": 3.714561842899394,
+   "n_D_le_1": 0,
+   "n_D_le_2": 0,
+   "min_max_xy_mm": 10.98820139632369,
+   "n_all_xy_within_5mm_any_ref": 0,
+   "n_green_near_duplicate": 1
+  },
+  "HO_vs_train72_nominal": {
+   "min_D": 1.9493548670966434,
+   "n_D_le_1": 0,
+   "n_D_le_2": 2,
+   "min_max_xy_mm": 3.524939428771144,
+   "n_all_xy_within_5mm_any_ref": 1,
+   "n_green_near_duplicate": 4
+  },
+  "HO_vs_stress12": {
+   "min_D": 4.338354197981763,
+   "n_D_le_1": 0,
+   "n_D_le_2": 0,
+   "min_max_xy_mm": 21.691770989908818,
+   "n_all_xy_within_5mm_any_ref": 0,
+   "n_green_near_duplicate": 0
+  }
+ },
+ "HO_vs_stress12_light": {
+  "min_d_intensity": 82.4990234375,
+  "min_d_color_temperature": 238.09716796875
+ }
+}

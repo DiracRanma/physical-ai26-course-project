@@ -1,0 +1,258 @@
+{
+ "rules": {
+  "labels": "exact McNemar p < 0.05: improved / worse; |b - c| >= 3 with p >= 0.05: directionally better / worse (not significant); otherwise no measurable effect",
+  "min_pairs": 40,
+  "sustained_lift": "z > 0.02 m above the first sample for >= 1.0 s"
+ },
+ "starts_inconsistent_by_pair": {
+  "R64-FT5K | R65": [],
+  "R64-FT5K | R66": [],
+  "R65 | R66": []
+ },
+ "runs": {
+  "R64-FT5K": {
+   "run": "R64-FT5K",
+   "successes": 39,
+   "episodes": 48,
+   "rate": 0.8125,
+   "wilson_lo": 0.680601328507153,
+   "wilson_hi": 0.8980860904515235,
+   "diag_episodes": 0,
+   "eval_sha256": "44e85b8d5c986b9cee8195e222b1bb5cd53be2bac4af1b897706843b67406838",
+   "seed": null,
+   "num_envs": 4,
+   "episode_length_s": 60.0,
+   "sustained_lift": {
+    "green": 42,
+    "blue": 42,
+    "red": 39
+   },
+   "first_without_sustained_lift": {
+    "none": 39,
+    "green": 6,
+    "red": 3
+   }
+  },
+  "R65": {
+   "run": "R65",
+   "successes": 36,
+   "episodes": 48,
+   "rate": 0.75,
+   "wilson_lo": 0.6121562719049204,
+   "wilson_hi": 0.8507936632620209,
+   "diag_episodes": 0,
+   "eval_sha256": "44e85b8d5c986b9cee8195e222b1bb5cd53be2bac4af1b897706843b67406838",
+   "seed": null,
+   "num_envs": 4,
+   "episode_length_s": 60.0,
+   "sustained_lift": {
+    "green": 38,
+    "blue": 37,
+    "red": 36
+   },
+   "first_without_sustained_lift": {
+    "none": 36,
+    "green": 10,
+    "red": 1,
+    "blue": 1
+   }
+  },
+  "R66": {
+   "run": "R66",
+   "successes": 40,
+   "episodes": 48,
+   "rate": 0.8333333333333334,
+   "wilson_lo": 0.7042217159874441,
+   "wilson_hi": 0.9130448642351444,
+   "diag_episodes": 0,
+   "eval_sha256": "44e85b8d5c986b9cee8195e222b1bb5cd53be2bac4af1b897706843b67406838",
+   "seed": null,
+   "num_envs": 4,
+   "episode_length_s": 60.0,
+   "sustained_lift": {
+    "green": 43,
+    "blue": 40,
+    "red": 41
+   },
+   "first_without_sustained_lift": {
+    "blue": 3,
+    "none": 40,
+    "green": 5
+   }
+  }
+ },
+ "comparisons": {
+  "R65 vs R64-FT5K": {
+   "new": "R65",
+   "control": "R64-FT5K",
+   "paired": 48,
+   "instruction_mismatch_excluded": 0,
+   "unpaired_new_rows": [],
+   "unpaired_control_rows": [],
+   "first_empty": null,
+   "green_stable": null,
+   "success": {
+    "both": 35,
+    "only_new_b": 1,
+    "only_control_c": 4,
+    "neither": 8,
+    "b_minus_c": -3,
+    "mcnemar_p": 0.375,
+    "new_paired": 36,
+    "control_paired": 39,
+    "control_failures_paired": 9,
+    "new_failures_paired": 12
+   },
+   "decision": {
+    "decision": "directionally worse (not significant)",
+    "b": 1,
+    "c": 4,
+    "b_minus_c": -3,
+    "mcnemar_p": 0.375,
+    "rule": "exact McNemar p < 0.05: improved / worse; |b - c| >= 3 with p >= 0.05: directionally better / worse (not significant); otherwise no measurable effect; at least 40 pairs",
+    "ceiling_note": null
+   },
+   "role": "primary",
+   "green_sustained_lift": {
+    "both": 38,
+    "only_new": 0,
+    "only_control": 4,
+    "neither": 6
+   },
+   "blue_sustained_lift": {
+    "both": 37,
+    "only_new": 0,
+    "only_control": 5,
+    "neither": 6
+   },
+   "red_sustained_lift": {
+    "both": 35,
+    "only_new": 1,
+    "only_control": 4,
+    "neither": 8
+   }
+  },
+  "R66 vs R64-FT5K": {
+   "new": "R66",
+   "control": "R64-FT5K",
+   "paired": 48,
+   "instruction_mismatch_excluded": 0,
+   "unpaired_new_rows": [],
+   "unpaired_control_rows": [],
+   "first_empty": null,
+   "green_stable": null,
+   "success": {
+    "both": 37,
+    "only_new_b": 3,
+    "only_control_c": 2,
+    "neither": 6,
+    "b_minus_c": 1,
+    "mcnemar_p": 1.0,
+    "new_paired": 40,
+    "control_paired": 39,
+    "control_failures_paired": 9,
+    "new_failures_paired": 8
+   },
+   "decision": {
+    "decision": "no measurable effect",
+    "b": 3,
+    "c": 2,
+    "b_minus_c": 1,
+    "mcnemar_p": 1.0,
+    "rule": "exact McNemar p < 0.05: improved / worse; |b - c| >= 3 with p >= 0.05: directionally better / worse (not significant); otherwise no measurable effect; at least 40 pairs",
+    "ceiling_note": null
+   },
+   "role": "secondary",
+   "green_sustained_lift": {
+    "both": 41,
+    "only_new": 2,
+    "only_control": 1,
+    "neither": 4
+   },
+   "blue_sustained_lift": {
+    "both": 39,
+    "only_new": 1,
+    "only_control": 3,
+    "neither": 5
+   },
+   "red_sustained_lift": {
+    "both": 38,
+    "only_new": 3,
+    "only_control": 1,
+    "neither": 6
+   }
+  }
+ },
+ "green_yaw_bins": {
+  "[-25,-15)": {
+   "R64-FT5K": [
+    10,
+    13
+   ],
+   "R65": [
+    7,
+    13
+   ],
+   "R66": [
+    10,
+    13
+   ]
+  },
+  "[-15,-5)": {
+   "R64-FT5K": [
+    11,
+    11
+   ],
+   "R65": [
+    11,
+    11
+   ],
+   "R66": [
+    11,
+    11
+   ]
+  },
+  "[-5,5)": {
+   "R64-FT5K": [
+    7,
+    7
+   ],
+   "R65": [
+    7,
+    7
+   ],
+   "R66": [
+    7,
+    7
+   ]
+  },
+  "[5,15)": {
+   "R64-FT5K": [
+    9,
+    9
+   ],
+   "R65": [
+    8,
+    9
+   ],
+   "R66": [
+    9,
+    9
+   ]
+  },
+  "[15,25)": {
+   "R64-FT5K": [
+    2,
+    8
+   ],
+   "R65": [
+    3,
+    8
+   ],
+   "R66": [
+    3,
+    8
+   ]
+  }
+ }
+}

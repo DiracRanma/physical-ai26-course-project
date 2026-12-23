@@ -1,0 +1,309 @@
+{
+ "_note": "Public copy: per-record entries of Cloud's runs and of private datasets were removed on 2026-12-23; the aggregate numbers are unchanged.",
+ "calibration_72_demos": {
+  "green": {
+   "yaw_offset_deg": 66.71846016192598,
+   "yaw_max_dev_deg": 0.34331988343512876,
+   "yaw_sd_deg": 0.07858077957206405,
+   "grasp_point_block_frame_mm": [
+    0.11377233458836222,
+    0.6233915633347037
+   ],
+   "n": 72
+  },
+  "blue": {
+   "yaw_offset_deg": -44.94957102759361,
+   "yaw_max_dev_deg": 5.666553977028258,
+   "yaw_sd_deg": 1.0047495350138116,
+   "grasp_point_block_frame_mm": [
+    -26.92795542332022,
+    -5.112576902072103
+   ],
+   "n": 72
+  },
+  "red": {
+   "yaw_offset_deg": -44.60302451642706,
+   "yaw_max_dev_deg": 33.53027535281115,
+   "yaw_sd_deg": 3.9321266569524744,
+   "grasp_point_block_frame_mm": [
+    2.974861592433837,
+    7.540891939527611
+   ],
+   "n": 72
+  }
+ },
+ "datasets": {
+  "ds8": {
+   "checksums": {
+    "repo": "toy-blocks-yaw25-firstgrasp-8-20261222",
+    "revision": "1bb653ea155f1ed9f6b5211afc76aa40bb801ce8",
+    "repo_files": 12,
+    "listed": 9,
+    "listed_in_audit_differs": [],
+    "not_listed": [
+     ".gitattributes",
+     "README.md",
+     "SHA256SUMS.json"
+    ],
+    "ok": 9,
+    "of": 9
+   },
+   "integrity": {
+    "info_episodes_frames": [
+     8,
+     20407
+    ],
+    "data_episodes_frames": [
+     8,
+     20407
+    ],
+    "audit_episodes_frames": [
+     8,
+     20407
+    ],
+    "audit_frames_per_episode_match": true,
+    "episode_index_values_ok": true,
+    "index_is_0_to_n": true,
+    "frame_index_contiguous": true,
+    "max_timestamp_error_s": 1.7801920577653618e-06,
+    "task_index_values": [
+     0
+    ],
+    "nonfinite_action_state": 0,
+    "stats_finite": true,
+    "meta_episodes_match_data": true,
+    "videos": {
+     "front": {
+      "meta_length_error_frames": 4.547473508864641e-13,
+      "meta_contiguous": true,
+      "mp4_frames": 20407
+     },
+     "wrist": {
+      "meta_length_error_frames": 4.547473508864641e-13,
+      "meta_contiguous": true,
+      "mp4_frames": 20407
+     }
+    },
+    "fps": 60,
+    "gripper_cmd_values": [
+     -1.0,
+     1.0
+    ],
+    "frames_consistent": true
+   },
+   "episodes": 8,
+   "first_grasp_all_three": 8,
+   "n_close_values": [
+    3
+   ],
+   "empty_closes": 0,
+   "close_frames_equal_audit": 24,
+   "max_tcp_to_grasp_point_mm": {
+    "green": 15.43,
+    "blue": 70.3,
+    "red": 6.72
+   },
+   "coverage": {
+    "green": {
+     "recorded_range": [
+      -24.5,
+      24.5
+     ],
+     "bins_10deg": {
+      "[-25,-15)": 4,
+      "[-15,-5)": 0,
+      "[-5,5)": 0,
+      "[5,15)": 1,
+      "[15,25)": 3
+     },
+     "outside_25": 0,
+     "recorded_equals_design": 7,
+     "grasp_measured_minus_recorded_max_abs": 0.14,
+     "gripper_yaw_at_close_range_deg": [
+      42.11,
+      91.08
+     ]
+    },
+    "blue": {
+     "recorded_range": [
+      -24.5,
+      24.5
+     ],
+     "bins_10deg": {
+      "[-25,-15)": 3,
+      "[-15,-5)": 1,
+      "[-5,5)": 0,
+      "[5,15)": 0,
+      "[15,25)": 4
+     },
+     "outside_25": 0,
+     "recorded_equals_design": 7,
+     "gripper_yaw_at_close_range_deg": [
+      134.63,
+      135.24
+     ]
+    },
+    "red": {
+     "recorded_range": [
+      -24.5,
+      24.5
+     ],
+     "bins_10deg": {
+      "[-25,-15)": 4,
+      "[-15,-5)": 0,
+      "[-5,5)": 0,
+      "[5,15)": 1,
+      "[15,25)": 3
+     },
+     "outside_25": 0,
+     "recorded_equals_design": 7,
+     "gripper_yaw_at_close_range_deg": [
+      110.99,
+      160.62
+     ]
+    }
+   },
+   "light_in_range": true,
+   "n_light_settings": 4,
+   "n_sign_combinations": 8
+  },
+  "ds12": {
+   "checksums": {
+    "repo": "toy-blocks-yaw25-midrange-firstgrasp-12-20261222",
+    "revision": "a39753174027d9e74b85b403e6fa671ad7090904",
+    "repo_files": 12,
+    "listed": 9,
+    "listed_in_audit_differs": [],
+    "not_listed": [
+     ".gitattributes",
+     "README.md",
+     "SHA256SUMS.json"
+    ],
+    "ok": 9,
+    "of": 9
+   },
+   "integrity": {
+    "info_episodes_frames": [
+     12,
+     30589
+    ],
+    "data_episodes_frames": [
+     12,
+     30589
+    ],
+    "audit_episodes_frames": [
+     12,
+     30589
+    ],
+    "audit_frames_per_episode_match": true,
+    "episode_index_values_ok": true,
+    "index_is_0_to_n": true,
+    "frame_index_contiguous": true,
+    "max_timestamp_error_s": 1.7801920577653618e-06,
+    "task_index_values": [
+     0
+    ],
+    "nonfinite_action_state": 0,
+    "stats_finite": true,
+    "meta_episodes_match_data": true,
+    "videos": {
+     "front": {
+      "meta_length_error_frames": 1.8189894035458565e-12,
+      "meta_contiguous": true,
+      "mp4_frames": 30589
+     },
+     "wrist": {
+      "meta_length_error_frames": 1.8189894035458565e-12,
+      "meta_contiguous": true,
+      "mp4_frames": 30589
+     }
+    },
+    "fps": 60,
+    "gripper_cmd_values": [
+     -1.0,
+     1.0
+    ],
+    "frames_consistent": true
+   },
+   "episodes": 12,
+   "first_grasp_all_three": 12,
+   "n_close_values": [
+    3
+   ],
+   "empty_closes": 0,
+   "close_frames_equal_audit": 36,
+   "max_tcp_to_grasp_point_mm": {
+    "green": 2.45,
+    "blue": 29.89,
+    "red": 1.55
+   },
+   "coverage": {
+    "green": {
+     "recorded_range": [
+      -12.68,
+      23.21
+     ],
+     "bins_10deg": {
+      "[-25,-15)": 0,
+      "[-15,-5)": 4,
+      "[-5,5)": 1,
+      "[5,15)": 2,
+      "[15,25)": 5
+     },
+     "outside_25": 0,
+     "recorded_equals_design": 12,
+     "grasp_measured_minus_recorded_max_abs": 0.25,
+     "gripper_yaw_at_close_range_deg": [
+      53.91,
+      89.77
+     ]
+    },
+    "blue": {
+     "recorded_range": [
+      -20.89,
+      22.63
+     ],
+     "bins_10deg": {
+      "[-25,-15)": 4,
+      "[-15,-5)": 4,
+      "[-5,5)": 0,
+      "[5,15)": 3,
+      "[15,25)": 1
+     },
+     "outside_25": 0,
+     "recorded_equals_design": 12,
+     "gripper_yaw_at_close_range_deg": [
+      134.81,
+      135.23
+     ]
+    },
+    "red": {
+     "recorded_range": [
+      -23.44,
+      20.43
+     ],
+     "bins_10deg": {
+      "[-25,-15)": 5,
+      "[-15,-5)": 1,
+      "[-5,5)": 0,
+      "[5,15)": 2,
+      "[15,25)": 4
+     },
+     "outside_25": 0,
+     "recorded_equals_design": 12,
+     "gripper_yaw_at_close_range_deg": [
+      112.09,
+      156.44
+     ]
+    }
+   },
+   "light_in_range": true,
+   "n_light_settings": 2,
+   "n_sign_combinations": 6
+  }
+ },
+ "ds12_vs_ds8": {
+  "min_D": 2.594,
+  "near_duplicates": []
+ }
+}

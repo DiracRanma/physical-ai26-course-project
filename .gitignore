@@ -81,3 +81,14 @@ results/2026-12-22_yaw72-verify/nearest_*.csv
 results/2026-12-22_yaw72-verify/summary.json
 results/2026-12-22_yaw72-verify/figures/store-verify/
 results/2026-12-22_yaw72-verify/raw/dataset/
+# Per-scene outputs of the yaw analyses (derived from Cloud's private data) and local dry-run files
+results/2026-12-22_yaw25-verify/episodes.csv
+results/2026-12-22_yaw25-verify/train_scenes.json
+results/2026-12-22_yaw25-verify/nearest_*.csv
+results/2026-12-22_yaw25-verify/checksums.csv
+results/2026-12-22_yaw25-verify/figures/
+results/2026-12-22_yaw-official192/official192_pairs.csv
+results/2026-12-22_yaw-official192/train72_angles.csv
+results/2026-12-22_yaw-official192/nearest_*.csv
+results/2026-12-22_yaw-official192/check_cloud_xy_screen.csv
+e2/yaw-firstgrasp-prereg/dryrun/
