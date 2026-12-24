@@ -1,0 +1,4 @@
+Validation Report
+Conforms: True
+ Counter({('fresh6', 'green_block', '+'): 4, ('fresh6', 'green_block', '-'): 2, ('existing4', 'green_block', '+'): 1, ('existing4', 'green_block', '-'): 1, ('existing4', 'red_block', '+'): 1, ('existing4', 'red_block', '-'): 1}) 2311
+All three negative controls rejected

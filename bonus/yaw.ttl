@@ -1,0 +1,12 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix y: <urn:nchu:yaw:> .
+y:Check a sh:NodeShape; sh:targetClass y:Clip;
+ sh:property [sh:path y:startYaw; sh:minCount 1; sh:maxCount 1; sh:minInclusive -25; sh:maxInclusive 25],
+ [sh:path y:proofYaw; sh:minCount 1; sh:minInclusive -25; sh:maxInclusive 25],
+ [sh:path y:frames; sh:minCount 1; sh:minInclusive 1],
+ [sh:path y:sent; sh:hasValue false],
+ [sh:path y:accepted; sh:hasValue true],
+ [sh:path y:peak; sh:minCount 1; sh:minInclusive 35],
+ [sh:path y:takeover; sh:minCount 1; sh:lessThan y:close],
+ [sh:path y:close; sh:minCount 1],
+ [sh:path y:color; sh:in ("green_block" "red_block" "blue_block"); sh:minCount 1].

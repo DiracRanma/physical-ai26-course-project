@@ -11,6 +11,20 @@ This repository provides a simulation-based learning framework for robot manipul
 the whole pipeline (setup, recording, verification, training, evaluation, and
 diagnosis) and links to the detailed guides below.
 
+## NCHU course project: Toy Blocks Collection
+
+The team’s implementation and reproducibility resources are organized by branch. The course baseline remains on `main`; experimental changes are not merged into the original evaluator.
+
+| Branch / resource | Purpose |
+|---|---|
+| [main / bonus](bonus/REPRODUCE.md) | Advanced bounded-yaw RDF/SHACL `BoundedYawAxis` audit, negative controls, public inputs and optional R68 retraining source |
+| [experiment/toy-blocks-two-view-20261210](https://github.com/DiracRanma/physical-ai26-course-project/tree/experiment/toy-blocks-two-view-20261210) | Two-view collection, early data-generation and ACT training experiments ([pinned code](https://github.com/DiracRanma/physical-ai26-course-project/tree/9dc6130f7436d1793d072695392a2be8ec671050)) |
+| [experiment/all-angle-first-grasp-20261221](https://github.com/DiracRanma/physical-ai26-course-project/tree/experiment/all-angle-first-grasp-20261221) | Independent full-angle stress evaluation; historical exploratory experiment ([pinned code](https://github.com/DiracRanma/physical-ai26-course-project/tree/46eba5304e859e9e699f312d261d592eafc467eb)) |
+| [experiment/bounded-yaw25-20261222](https://github.com/DiracRanma/physical-ai26-course-project/tree/experiment/bounded-yaw25-20261222) | Independent bounded ±25° random-yaw evaluator ([pinned code](https://github.com/DiracRanma/physical-ai26-course-project/tree/49ffa9043edbd220b551433689c37fd7d1ee2e86)) |
+| [ella/data-verification](https://github.com/DiracRanma/physical-ai26-course-project/tree/ella/data-verification) | Data verification, independent paired evaluation and diagnostic evidence; see its `e2/` directory ([pinned code](https://github.com/DiracRanma/physical-ai26-course-project/tree/916b7242678e0be02b699d80b88007d7896d1a0e)) |
+
+**Public evidence and model selection:** [team datasets and model index](https://huggingface.co/physical-ai26-toy-blocks), [R68 final checkpoint and evaluation records](https://huggingface.co/physical-ai26-toy-blocks/toy-blocks-act-r68-preclose-dagger10-kd2-ft5k-20261223/tree/aee57de81a3253c4c5ec6c326a7ab09e7de193b6), [R64 reference checkpoint](https://huggingface.co/physical-ai26-toy-blocks/toy-blocks-act-r64-r59-firstgrasp-regrasp-kd-ft5k-20261220/tree/0ab906632f4df4480b58d298067578d0a479ef5c), [R67 sampling plan](https://huggingface.co/physical-ai26-toy-blocks/toy-blocks-act-r68-preclose-dagger10-kd2-ft5k-20261223/tree/aee57de81a3253c4c5ec6c326a7ab09e7de193b6/preclose-dagger4), and [independent evaluation results](https://huggingface.co/datasets/physical-ai26-toy-blocks/toy-blocks-ella-eval). R68 achieved 48/48 on official seed 42 and 47/48 on a separate official seed 20261223 run; independent matched evaluations do not establish significant superiority over R64. The fixed archived ±25° panel scored 36/48 (R64) versus 39/48 (R68); see the [Advanced runbook](bonus/REPRODUCE.md) for the distinction between matched archives and fresh-seed evaluations.
+
 ## Python environments
 
 Two [uv](https://docs.astral.sh/uv/) environments are kept separate, because
