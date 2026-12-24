@@ -1,0 +1,22 @@
+{
+  "model": "R68",
+  "repo": "physical-ai26-toy-blocks/toy-blocks-act-r68-preclose-dagger10-kd2-ft5k-20261223",
+  "revision": "76fcf8fff9c2341b44456f7afb4fec72d4e6ac38",
+  "weight_sha256": "9afa5aac3820e9d364383ea8d58903ef4e3f4986ea8b75a0a0385fca9be7cf36",
+  "code": "HCIS-Lab/physical-ai26-course-project@60e3e6e",
+  "eval_sha256": "e14a0997c2c786ecbf1511824ad2f3ed17d164f7793d1e38441e28088ddb0813",
+  "seed": 42,
+  "episodes": 50,
+  "num_envs": 4,
+  "episode_length_s": 60.0,
+  "n_action_steps": 1,
+  "temporal_ensemble_coeff": 0.01,
+  "chunk_size": 120,
+  "success": 43,
+  "total": 50,
+  "rate": 0.86,
+  "wilson95": [
+    0.7381380628941446,
+    0.9304916657298371
+  ]
+}
